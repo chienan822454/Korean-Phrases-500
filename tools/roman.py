@@ -1,7 +1,9 @@
 # -*- coding: utf-8 -*-
 """韓文羅馬拼音（依發音的「國語羅馬字表記法」RR）：
    以「詞」（空白分開的一段）為單位，詞裡面套用發音規則：連音、ㅎ 脫落、送氣化、鼻音化、流音化、顎化、收尾音 7 個代表音。
-   不標硬音化（학교＝hakgyo）。ㄴ 添加等少數例外用 OVERRIDE 指定整個詞的拼法。"""
+   不標硬音化（학교＝hakgyo）。ㄴ 添加等少數例外用 OVERRIDE 指定整個詞的拼法。
+   詞後面的 요（그럼요、정말요）照標準發音連音：그럼요＝geureomyo（國立國語院：[그러묘]，口語也常聽到 [그럼뇨]）。
+   몇、못 和下一個詞連著唸（標準發音法第 15、18 項）：몇 년＝myeon nyeon、못 먹어요＝mon meogeoyo、몇 월＝myeodwol。"""
 import re
 CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ'
 JUNG = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ','ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ']
@@ -19,7 +21,6 @@ NASAL = {'ㄱ':'ㅇ','ㄷ':'ㄴ','ㅂ':'ㅁ'}
 OVERRIDE = {
   '맛없어요':'madeopseoyo','맛없다':'madeopda',
   '지하철역이':'jihacheollyeogi','지하철역':'jihacheollyeok','명동역':'myeongdongnyeok','강남역에':'gangnamnyeoge','강남역':'gangnamnyeok','서울역':'seoullyeok',
-  '정말요':'jeongmallyo','그럼요':'geureomnyo','요즘요':'yojeumnyo','씨는요':'ssineunnyo','별말씀을요':'byeolmalsseumeullyo',
 }
 def dec(ch):
     s = ord(ch) - 0xAC00
@@ -74,9 +75,19 @@ def word_roman(w):
         if c == 'ㄹ' and k > 0 and sy[k-1][2] and NEUT[sy[k-1][2]] == 'ㄹ': r = 'l'
         out += r + R_JUNG[v] + R_JONG[f]
     return re.sub(r'([ktp])\1\1', r'\1\1', out)   # 색깔＝saekkal（不寫成 saekkkal）
+# 몇、못 後面接這些母音開頭的詞：收尾音唸成 ㄷ 連到下一個字（ㅣ、ㅑ、ㅕ、ㅛ、ㅠ 開頭的不算，那是 ㄴ 添加）
+LINK_V = set('ㅏㅐㅓㅔㅗㅘㅙㅚㅜㅝㅞㅟㅡㅢ')
 def roman(text):
-    """整句：每個詞分開拼，標點、空白照原樣保留，全部小寫。"""
-    return re.sub(r'[\uac00-\ud7a3]+', lambda m: word_roman(m.group(0)), text)
+    """整句：每個詞分開拼，標點、空白照原樣保留，全部小寫。
+       몇、못 和後面的詞連著唸：後面是 ㄴ／ㅁ 開頭 → 鼻音化（몇 년＝myeon nyeon）；後面是母音開頭 → 連音（몇 월＝myeodwol）。"""
+    parts = re.split(r'([\uac00-\ud7a3]+)', text)     # 單數位置是韓文詞
+    out = [word_roman(x) if k % 2 else x for k, x in enumerate(parts)]
+    for k in range(1, len(parts) - 2, 2):
+        if parts[k] in ('몇', '못') and parts[k + 1] == ' ':
+            c, v, _ = dec(parts[k + 2][0]); base = {'몇': 'myeo', '못': 'mo'}[parts[k]]
+            if c in ('ㄴ', 'ㅁ'): out[k] = base + 'n'
+            elif c == 'ㅇ' and v in LINK_V: out[k], out[k + 1] = base + 'd', ''
+    return ''.join(out)
 def syll_roman(ch):
     """單一個字（字母頁）：不套連音規則。"""
     c, v, f = dec(ch)
@@ -89,5 +100,8 @@ if __name__ == '__main__':
          '좋습니다':'josseumnida','먹는':'meongneun','있는':'inneun','입맛에':'immase','끝내줘요':'kkeunnaejwoyo','설날':'seollal','신라':'silla','종로':'jongno','독립':'dongnip',
          '한국어':'hangugeo','학교':'hakgyo','오랜만이에요':'oraenmanieyo','처음':'cheoeum','뵙겠습니다':'boepgetseumnida','화장실이':'hwajangsiri','잃어버렸어요':'ireobeoryeosseoyo',
          '놓쳤어요':'notchyeosseoyo','짧아요':'jjalbayo','콜라':'kolla','플러스':'peulleoseu','전화':'jeonhwa','의사':'uisa','값이':'gapsi','있습니다':'itseumnida','늦지':'neutji','읽고':'ilgo','색깔':'saekkal',}
-    bad = [(k, word_roman(k), v) for k, v in T.items() if word_roman(k) != v]
+    S = {'그럼요.':'geureomyo.','정말요?':'jeongmaryo?','준호 씨는요?':'junho ssineunyo?','별말씀을요.':'byeolmalsseumeuryo.','서울역':'seoullyeok',
+         '몇 년생이에요?':'myeon nyeonsaengieyo?','몇 월 며칠이에요?':'myeodwol myeochirieyo?','몇 시예요?':'myeot siyeyo?','몇 명이에요?':'myeon myeongieyo?',
+         '매운 거 잘 못 먹어요.':'maeun geo jal mon meogeoyo.','못 알아들었어요.':'modaradeureosseoyo.','못 와요?':'modwayo?','못 읽어요.':'mot ilgeoyo.','잘 못해요.':'jal motaeyo.'}
+    bad = [(k, word_roman(k), v) for k, v in T.items() if word_roman(k) != v] + [(k, roman(k), v) for k, v in S.items() if roman(k) != v]
     print('romanizer self-test:', 'all ok' if not bad else bad)

@@ -136,7 +136,7 @@ const EN_KEY = 'phrases500v1', EN_REC = '{"v":1,"s":{"1":{"st":3,"due":"2099-01-
   }
   ok(spoke >= 3 && perfect === spoke, `口說練習：說對就 100 分（空格、標點不算）（${perfect}/${spoke}）`);
   ok(quiet, '口說練習：🤫 不方便說話時改看韓文');
-  // 韓文評分：空格、數字（3시＝세 시、5분＝오 분、10000원＝만 원）、돼요／되요、예요／에요 都算對；人名不算分；說錯的字扣分
+  // 韓文評分：空格、數字（3시＝세 시、5분＝오 분、10000원＝만 원）、돼요／되요、예요／에요、화이팅／파이팅 都算對；人名不算分；說錯的字扣分
   const sc = await p.evaluate(() => [
     scoreSpeech('지금 몇 시예요?', ['지금 몇시에요']).score,
     scoreSpeech('세 시요? 좋아요, 그때 봐요.', ['3시요 좋아요 그때 봐요']).score,
@@ -145,10 +145,11 @@ const EN_KEY = 'phrases500v1', EN_REC = '{"v":1,"s":{"1":{"st":3,"due":"2099-01-
     scoreSpeech('카드 돼요?', ['카드 되요']).score,
     scoreSpeech('민지 씨, 잘 지냈어요?', ['민주 씨 잘 지냈어요']).score,
     scoreSpeech('이 음료수 원 플러스 원이에요?', ['이 음료수 1+1이에요']).score >= 80 ? 100 : 0,
+    scoreSpeech('내일 발표 파이팅!', ['내일 발표 화이팅']).score,
     scoreSpeech('감사합니다.', ['고맙습니다']).score,
     scoreSpeech('감사합니다.', ['감사']).score,
     scoreSpeech('감사합니다.', []).score]);
-  ok(sc.slice(0, 7).every(x => x === 100) && sc[7] < 80 && sc[8] < 80 && sc[9] === 0, `韓文評分公平：常見辨識差異算對、說錯或沒說完扣分（${sc.join('/')}）`);
+  ok(sc.slice(0, 8).every(x => x === 100) && sc[8] < 80 && sc[9] < 80 && sc[10] === 0, `韓文評分公平：常見辨識差異算對、說錯或沒說完扣分（${sc.join('/')}）`);
   const hl = await p.evaluate(() => scoreSpeech('민지 씨, 잘 지냈어요?', ['잘 지냈어요']).html);
   ok(hl.includes('class="skip"') && hl.includes('class="hit"') && hl.includes('class="miss"'), '評分畫面：綠色＝聽到、紅色＝沒聽到、灰色＝人名不算分');
   await p.click('#stEnd');

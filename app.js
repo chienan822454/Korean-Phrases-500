@@ -4,8 +4,8 @@
          6 片語清單 7 測驗 8 字母（字母表、拼字、字母小測驗、音變、說話的禮貌程度） 9 聽力自動播放 10 進度與設定 11 啟動與更新 */
 'use strict';
 /* ---------- 1 版本與工具 ---------- */
-const APP_VERSION='1.0.0';
-const WHATSNEW='第一版：500 個韓語日常片語、字母入門、羅馬拼音、🎤 口說評分';
+const APP_VERSION='1.0.1';
+const WHATSNEW='依校對表修正 56 個片語：中文、例句和小提醒更準確，羅馬拼音照標準發音（그럼요、몇 월）';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -119,8 +119,10 @@ const SINO=['','일','이','삼','사','오','육','칠','팔','구'];
 function sino(n){if(!n)return'영';let s='';const m=Math.floor(n/10000);if(m)s+=(m>1?sino(m):'')+'만';n%=10000;[[1000,'천'],[100,'백'],[10,'십']].forEach(([v,w])=>{const d=Math.floor(n/v);if(d)s+=(d>1?SINO[d]:'')+w;n%=v});return s+SINO[n]}
 const NAT=['','한','두','세','네','다섯','여섯','일곱','여덟','아홉'],NTEN=['','열','스물','서른','마흔','쉰','예순','일흔','여든','아흔'];
 function native(n){if(n<1||n>99)return null;if(n===20)return'스무';return NTEN[Math.floor(n/10)]+NAT[n%10]}
+/* 外來語的不同寫法：辨識結果換成 App 裡的標準寫法再比（口語常說 화이팅，標準寫法 파이팅） */
+const ALIAS=[[/화이팅/g,'파이팅']];
 function numVariants(s){
-  s=String(s).replace(/(\d),(?=\d{3})/g,'$1').replace(/\+/g,' 플러스 ');
+  s=ALIAS.reduce((t,[a,b])=>t.replace(a,b),String(s)).replace(/(\d),(?=\d{3})/g,'$1').replace(/\+/g,' 플러스 ');
   if(!/\d/.test(s))return[s];
   return[s.replace(/\d+/g,d=>sino(+d)),s.replace(/\d+/g,d=>native(+d)||sino(+d))];
 }

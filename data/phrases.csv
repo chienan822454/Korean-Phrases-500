@@ -5,8 +5,8 @@
 4,打招呼與寒暄,入門,正式,처음 뵙겠습니다.,cheoeum boepgetseumnida.,初次見面。,처음 뵙겠습니다. 김민수입니다.,cheoeum boepgetseumnida. gimminsuimnida.,初次見面，我是金民秀。,很有禮貌的初次見面問候
 5,打招呼與寒暄,入門,禮貌,만나서 반가워요.,mannaseo bangawoyo.,很高興認識你。,만나서 반가워요. 저는 지은이에요.,mannaseo bangawoyo. jeoneun jieunieyo.,很高興認識你，我是智恩。,
 6,打招呼與寒暄,入門,禮貌,저도 반가워요.,jeodo bangawoyo.,我也很高興認識你。,저도 반가워요. 저는 준호예요.,jeodo bangawoyo. jeoneun junhoyeyo.,我也很高興認識你，我是俊浩。,名字最後一個字有收尾音用 이에요，沒有用 예요
-7,打招呼與寒暄,入門,禮貌,잘 지냈어요?,jal jinaesseoyo?,你過得好嗎？,"민지 씨, 잘 지냈어요?","minji ssi, jal jinaesseoyo?",敏智，你過得好嗎？,好一陣子沒見時問；씨 加在名字後面表示尊重
-8,打招呼與寒暄,入門,禮貌,"네, 잘 지냈어요.","ne, jal jinaesseoyo.",嗯，我過得很好。,"네, 잘 지냈어요. 준호 씨는요?","ne, jal jinaesseoyo. junho ssineunnyo?",嗯，我過得很好。俊浩你呢？,
+7,打招呼與寒暄,入門,禮貌,잘 지냈어요?,jal jinaesseoyo?,你過得好嗎？,"민지 씨, 잘 지냈어요?","minji ssi, jal jinaesseoyo?",敏智，你過得好嗎？,好一陣子沒見時問；씨 加在名字後面，用於同輩或不熟的人（對長輩、上司要用職稱）
+8,打招呼與寒暄,入門,禮貌,"네, 잘 지냈어요.","ne, jal jinaesseoyo.",嗯，我過得很好。,"네, 잘 지냈어요. 준호 씨는요?","ne, jal jinaesseoyo. junho ssineunyo?",嗯，我過得很好。俊浩你呢？,
 9,打招呼與寒暄,入門,禮貌,오랜만이에요.,oraenmanieyo.,好久不見。,"와, 정말 오랜만이에요!","wa, jeongmal oraenmanieyo!",哇，真的好久不見！,
 10,打招呼與寒暄,入門,禮貌,이름이 뭐예요?,ireumi mwoyeyo?,你叫什麼名字？,실례지만 이름이 뭐예요?,sillyejiman ireumi mwoyeyo?,不好意思，請問你叫什麼名字？,對長輩要說 성함이 어떻게 되세요?
 11,打招呼與寒暄,入門,禮貌,저는 대만 사람이에요.,jeoneun daeman saramieyo.,我是台灣人。,저는 대만 사람이에요. 타이베이에서 왔어요.,jeoneun daeman saramieyo. taibeieseo wasseoyo.,我是台灣人，從台北來的。,
@@ -20,26 +20,26 @@
 19,打招呼與寒暄,基礎,正式,만나서 반갑습니다.,mannaseo bangapseumnida.,很高興認識您。,만나서 반갑습니다. 이민수라고 합니다.,mannaseo bangapseumnida. iminsurago hamnida.,很高興認識您，我叫李民秀。,比 만나서 반가워요 更正式
 20,打招呼與寒暄,基礎,正式,잘 부탁드립니다.,jal butakdeurimnida.,請多多指教。,앞으로 잘 부탁드립니다.,apeuro jal butakdeurimnida.,以後請多多指教。,初次見面、開始一起做事時說
 21,打招呼與寒暄,基礎,禮貌,어떻게 지냈어요?,eotteoke jinaesseoyo?,你最近過得怎麼樣？,오랜만이에요. 어떻게 지냈어요?,oraenmanieyo. eotteoke jinaesseoyo?,好久不見，最近過得怎麼樣？,
-22,打招呼與寒暄,基礎,禮貌,그냥 그래요.,geunyang geuraeyo.,還好；普普通通。,요즘요? 그냥 그래요.,yojeumnyo? geunyang geuraeyo.,最近嗎？還好啦。,
+22,打招呼與寒暄,基礎,禮貌,그냥 그래요.,geunyang geuraeyo.,還好；普普通通。,요즘요? 그냥 그래요.,yojeumyo? geunyang geuraeyo.,最近嗎？還好啦。,
 23,打招呼與寒暄,基礎,禮貌,요즘 바빠요?,yojeum bappayo?,最近忙嗎？,요즘 바빠요? 얼굴 보기 힘드네요.,yojeum bappayo? eolgul bogi himdeuneyo.,最近忙嗎？都很難見到你。,
 24,打招呼與寒暄,基礎,禮貌,좋은 하루 보내세요.,joeun haru bonaeseyo.,祝你有美好的一天。,감사합니다. 좋은 하루 보내세요!,gamsahamnida. joeun haru bonaeseyo!,謝謝，祝你有美好的一天！,
 25,打招呼與寒暄,基礎,禮貌,다음에 봐요.,daeume bwayo.,下次見。,그럼 다음에 봐요.,geureom daeume bwayo.,那下次見。,
 26,打招呼與寒暄,實用,禮貌,좋은 아침이에요.,joeun achimieyo.,早安。,좋은 아침이에요! 잘 잤어요?,joeun achimieyo! jal jasseoyo?,早安！睡得好嗎？,比較輕鬆的早安；一般說 안녕하세요 就可以
-27,打招呼與寒暄,實用,禮貌,몇 살이에요?,myeot sarieyo?,你幾歲？,민수 씨는 몇 살이에요?,minsu ssineun myeot sarieyo?,民秀，你幾歲？,韓國人常問年齡，用來決定稱呼和說話方式
+27,打招呼與寒暄,實用,禮貌,몇 살이에요?,myeot sarieyo?,你幾歲？,민수 씨는 몇 살이에요?,minsu ssineun myeot sarieyo?,民秀，你幾歲？,韓國人常問年齡來決定稱呼和說話方式；對長輩或剛認識的人，客氣的問法是 나이가 어떻게 되세요?
 28,打招呼與寒暄,實用,禮貌,무슨 일 해요?,museun il haeyo?,你做什麼工作？,준호 씨는 무슨 일 해요?,junho ssineun museun il haeyo?,俊浩，你做什麼工作？,
 29,打招呼與寒暄,實用,禮貌,취미가 뭐예요?,chwimiga mwoyeyo?,你的興趣是什麼？,취미가 뭐예요? 저는 등산을 좋아해요.,chwimiga mwoyeyo? jeoneun deungsaneul joahaeyo.,你的興趣是什麼？我喜歡爬山。,漢字：趣味
 30,打招呼與寒暄,實用,禮貌,밥 먹었어요?,bap meogeosseoyo?,吃飯了嗎？,점심시간이네요. 밥 먹었어요?,jeomsimsiganineyo. bap meogeosseoyo?,午餐時間到了，吃飯了嗎？,韓國人常用的寒暄，像「吃飽沒」
 31,打招呼與寒暄,實用,禮貌,주말 잘 보냈어요?,jumal jal bonaesseoyo?,週末過得好嗎？,안녕하세요! 주말 잘 보냈어요?,annyeonghaseyo! jumal jal bonaesseoyo?,你好！週末過得好嗎？,
 32,打招呼與寒暄,實用,禮貌,주말 잘 보내세요.,jumal jal bonaeseyo.,週末愉快。,수고하셨어요. 주말 잘 보내세요!,sugohasyeosseoyo. jumal jal bonaeseyo!,辛苦了，週末愉快！,
 33,打招呼與寒暄,實用,禮貌,먼저 갈게요.,meonjeo galgeyo.,我先走了。,"죄송해요, 오늘은 먼저 갈게요.","joesonghaeyo, oneureun meonjeo galgeyo.",不好意思，今天我先走了。,
-34,打招呼與寒暄,實用,禮貌,수고하세요.,sugohaseyo.,辛苦了（道別時說）。,커피 감사합니다. 수고하세요!,keopi gamsahamnida. sugohaseyo!,謝謝你的咖啡，辛苦了！,對還在工作的人道別時說；對長輩不太適合
+34,打招呼與寒暄,實用,禮貌,수고하세요.,sugohaseyo.,辛苦了（道別時說）。,커피 감사합니다. 수고하세요!,keopi gamsahamnida. sugohaseyo!,謝謝你的咖啡，辛苦了！,對還在工作的人（例如店員）道別時說；對上司、長輩改說 안녕히 계세요 或 감사합니다
 35,打招呼與寒暄,實用,禮貌,새해 복 많이 받으세요.,saehae bok mani badeuseyo.,新年快樂。,"선생님, 새해 복 많이 받으세요!","seonsaengnim, saehae bok mani badeuseyo!",老師，新年快樂！,直譯「新年多多得福」
 36,打招呼與寒暄,實用,禮貌,오늘 날씨 좋네요.,oneul nalssi jonneyo.,今天天氣真好。,"와, 오늘 날씨 좋네요!","wa, oneul nalssi jonneyo!",哇，今天天氣真好！,文法 -네요：發現、感嘆的語氣
-37,打招呼與寒暄,進階,禮貌,식사하셨어요?,siksahasyeosseoyo?,您用餐了嗎？,"안녕하세요, 선생님. 식사하셨어요?","annyeonghaseyo, seonsaengnim. siksahasyeosseoyo?",老師好，您用餐了嗎？,밥 먹었어요? 的敬語說法，對長輩用
-38,打招呼與寒暄,進階,禮貌,그동안 잘 지내셨어요?,geudongan jal jinaesyeosseoyo?,這段時間您過得好嗎？,"선생님, 그동안 잘 지내셨어요?","seonsaengnim, geudongan jal jinaesyeosseoyo?",老師，這段時間您過得好嗎？,文法 -셨-：對長輩的敬語
+37,打招呼與寒暄,進階,禮貌,식사하셨어요?,siksahasyeosseoyo?,您用餐了嗎？,"안녕하세요, 선생님. 식사하셨어요?","annyeonghaseyo, seonsaengnim. siksahasyeosseoyo?",老師好，您用餐了嗎？,밥 먹었어요? 的敬語說法，對長輩、上司或不熟的人用
+38,打招呼與寒暄,進階,禮貌,그동안 잘 지내셨어요?,geudongan jal jinaesyeosseoyo?,這段時間您過得好嗎？,"선생님, 그동안 잘 지내셨어요?","seonsaengnim, geudongan jal jinaesyeosseoyo?",老師，這段時間您過得好嗎？,文法 -셨-＝敬語 -시-＋過去式：尊敬對方（長輩、上司、客人、不熟的人）
 39,打招呼與寒暄,進階,正式,다녀오겠습니다.,danyeoogetseumnida.,我出門了。,"엄마, 학교 다녀오겠습니다!","eomma, hakgyo danyeoogetseumnida!",媽，我去上學了！,出門時對家人說，直譯「我去去就回」
 40,打招呼與寒暄,進階,正式,다녀왔습니다.,danyeowatseumnida.,我回來了。,"엄마, 다녀왔습니다!","eomma, danyeowatseumnida!",媽，我回來了！,
-41,打招呼與寒暄,進階,禮貌,이쪽은 제 친구예요.,ijjogeun je chinguyeyo.,這位是我的朋友。,소개할게요. 이쪽은 제 친구예요.,sogaehalgeyo. ijjogeun je chinguyeyo.,我來介紹，這位是我的朋友。,介紹別人時用 이쪽（這邊）比較有禮貌
+41,打招呼與寒暄,進階,禮貌,이쪽은 제 친구예요.,ijjogeun je chinguyeyo.,這位是我的朋友。,소개할게요. 이쪽은 제 친구예요.,sogaehalgeyo. ijjogeun je chinguyeyo.,我來介紹，這位是我的朋友。,介紹別人時說 이쪽（這邊），比 이 사람（這個人）客氣；介紹長輩用 이분（這位）
 42,打招呼與寒暄,進階,禮貌,다음에 또 봬요.,daeume tto bwaeyo.,下次再見（敬語）。,오늘 감사했습니다. 다음에 또 봬요.,oneul gamsahaetseumnida. daeume tto bwaeyo.,今天謝謝您，下次再見。,봬요＝뵈어요，「見（長輩）」的敬語
 43,打招呼與寒暄,進階,半語,잘 지냈어?,jal jinaesseo?,你過得好嗎？（半語）,"민수야, 오랜만이야! 잘 지냈어?","minsuya, oraenmaniya! jal jinaesseo?",民秀，好久不見！過得好嗎？,半語：對熟朋友；名字後面加 아／야
 44,打招呼與寒暄,進階,半語,나중에 봐.,najunge bwa.,之後見。（半語）,나 먼저 갈게. 나중에 봐!,na meonjeo galge. najunge bwa!,我先走囉，之後見！,半語
@@ -47,15 +47,15 @@
 46,打招呼與寒暄,熟練,禮貌,들어가세요.,deureogaseyo.,慢走；回去小心。,오늘 감사했어요. 조심히 들어가세요.,oneul gamsahaesseoyo. josimhi deureogaseyo.,今天謝謝你，回去路上小心。,道別、講完電話時常說
 47,打招呼與寒暄,熟練,禮貌,말 편하게 하세요.,mal pyeonhage haseyo.,跟我說話不用那麼客氣。,제가 동생이니까 말 편하게 하세요.,jega dongsaenginikka mal pyeonhage haseyo.,我比你小，跟我說話不用那麼客氣。,請年紀比自己大的人用半語跟自己說話
 48,打招呼與寒暄,熟練,禮貌,우리 말 놓을까요?,uri mal noeulkkayo?,我們要不要改用半語？,동갑이네요! 우리 말 놓을까요?,donggabineyo! uri mal noeulkkayo?,我們同年耶！要不要改用半語說話？,말을 놓다＝改用半語；通常同年或變熟時問
-49,打招呼與寒暄,熟練,禮貌,몇 년생이에요?,myeot nyeonsaengieyo?,你是哪一年出生的？,저는 구오년생이에요. 몇 년생이에요?,jeoneun guonyeonsaengieyo. myeot nyeonsaengieyo?,我是 95 年出生的，你是哪一年？,常用出生年份比年紀；95 年生常唸成 구오년생
+49,打招呼與寒暄,熟練,禮貌,몇 년생이에요?,myeon nyeonsaengieyo?,你是哪一年出生的？,저는 구오년생이에요. 몇 년생이에요?,jeoneun guonyeonsaengieyo. myeon nyeonsaengieyo?,我是 95 年出生的，你是哪一年？,常用出生年份比年紀；95 年生常唸成 구오년생；몇 년 連著唸成 [면년]
 50,打招呼與寒暄,熟練,禮貌,얼굴 좋아 보여요.,eolgul joa boyeoyo.,你氣色看起來很好。,요즘 얼굴 좋아 보여요. 좋은 일 있어요?,yojeum eolgul joa boyeoyo. joeun il isseoyo?,你最近氣色很好，有什麼好事嗎？,
 51,請求、道謝與道歉,入門,正式,감사합니다.,gamsahamnida.,謝謝。,도와주셔서 감사합니다.,dowajusyeoseo gamsahamnida.,謝謝您的幫忙。,最常用、最安全的道謝；漢字：感謝
 52,請求、道謝與道歉,入門,正式,고맙습니다.,gomapseumnida.,謝謝。,정말 고맙습니다.,jeongmal gomapseumnida.,真的很謝謝您。,和 감사합니다 一樣常用
-53,請求、道謝與道歉,入門,禮貌,고마워요.,gomawoyo.,謝謝。,커피 사 줘서 고마워요.,keopi sa jwoseo gomawoyo.,謝謝你請我喝咖啡。,對朋友、同輩用
+53,請求、道謝與道歉,入門,禮貌,고마워요.,gomawoyo.,謝謝。,커피 사 줘서 고마워요.,keopi sa jwoseo gomawoyo.,謝謝你請我喝咖啡。,禮貌體，對誰都能說，語氣比較親切；正式場合、對長輩用 감사합니다
 54,請求、道謝與道歉,入門,正式,죄송합니다.,joesonghamnida.,對不起；很抱歉。,정말 죄송합니다. 다시는 안 그럴게요.,jeongmal joesonghamnida. dasineun an geureolgeyo.,真的很抱歉，我不會再這樣了。,正式的道歉
-55,請求、道謝與道歉,入門,禮貌,미안해요.,mianhaeyo.,對不起。,미안해요. 제가 잘못했어요.,mianhaeyo. jega jalmotaesseoyo.,對不起，是我不對。,對朋友、同輩用
+55,請求、道謝與道歉,入門,禮貌,미안해요.,mianhaeyo.,對不起。,미안해요. 제가 잘못했어요.,mianhaeyo. jega jalmotaesseoyo.,對不起，是我不對。,禮貌體，語氣比較輕；正式場合、對長輩道歉用 죄송합니다
 56,請求、道謝與道歉,入門,禮貌,괜찮아요.,gwaenchanayo.,沒關係；不用了。,괜찮아요. 다친 데 없어요.,gwaenchanayo. dachin de eopseoyo.,沒關係，我沒受傷。,也可以用來婉拒：「不用了」
-57,請求、道謝與道歉,入門,禮貌,천만에요.,cheonmaneyo.,不客氣。,천만에요. 언제든지 말하세요.,cheonmaneyo. eonjedeunji malhaseyo.,不客氣，隨時跟我說。,回應別人的道謝
+57,請求、道謝與道歉,入門,禮貌,천만에요.,cheonmaneyo.,不客氣。,천만에요. 언제든지 말하세요.,cheonmaneyo. eonjedeunji malhaseyo.,不客氣，隨時跟我說。,課本常教，口語比較少用；平常回 아니에요，客氣一點說 별말씀을요
 58,請求、道謝與道歉,入門,正式,실례합니다.,sillyehamnida.,不好意思；打擾了。,실례합니다. 여기 앉아도 돼요?,sillyehamnida. yeogi anjado dwaeyo?,不好意思，請問可以坐這裡嗎？,問路、借過、進辦公室時用；漢字：失禮
 59,請求、道謝與道歉,入門,禮貌,저기요.,jeogiyo.,那個…不好意思。（叫住人）,"저기요, 이거 떨어졌어요.","jeogiyo, igeo tteoreojyeosseoyo.",不好意思，你的東西掉了。,叫住陌生人、店員時用
 60,請求、道謝與道歉,入門,禮貌,잠깐만요.,jamkkanmanyo.,等一下。,잠깐만요! 같이 가요.,jamkkanmanyo! gachi gayo.,等一下！一起走吧。,
@@ -67,14 +67,14 @@
 66,請求、道謝與道歉,基礎,禮貌,늦어서 죄송해요.,neujeoseo joesonghaeyo.,抱歉我遲到了。,늦어서 죄송해요. 길이 많이 막혔어요.,neujeoseo joesonghaeyo. giri mani makyeosseoyo.,抱歉我遲到了，路上很塞。,
 67,請求、道謝與道歉,基礎,禮貌,잠시만요.,jamsimanyo.,請稍等一下。,"잠시만요, 금방 올게요.","jamsimanyo, geumbang olgeyo.",請稍等，我馬上回來。,比 잠깐만요 客氣
 68,請求、道謝與道歉,基礎,禮貌,먼저 하세요.,meonjeo haseyo.,您先請。,"아니에요, 먼저 하세요.","anieyo, meonjeo haseyo.",不不，您先請。,
-69,請求、道謝與道歉,基礎,禮貌,들어오세요.,deureooseyo.,請進。,문 열려 있어요. 들어오세요.,mun yeollyeo isseoyo. deureooseyo.,門沒鎖，請進。,
+69,請求、道謝與道歉,基礎,禮貌,들어오세요.,deureooseyo.,請進。,문 열려 있어요. 들어오세요.,mun yeollyeo isseoyo. deureooseyo.,門開著，請進。,
 70,請求、道謝與道歉,基礎,禮貌,앉으세요.,anjeuseyo.,請坐。,여기 앉으세요.,yeogi anjeuseyo.,請坐這裡。,
 71,請求、道謝與道歉,基礎,禮貌,제가 할게요.,jega halgeyo.,我來吧。,설거지는 제가 할게요.,seolgeojineun jega halgeyo.,碗我來洗吧。,
 72,請求、道謝與道歉,基礎,半語,고마워.,gomawo.,謝謝。（半語）,선물 고마워! 정말 마음에 들어.,seonmul gomawo! jeongmal maeume deureo.,謝謝你的禮物！我真的很喜歡。,半語：對熟朋友、晚輩
 73,請求、道謝與道歉,基礎,半語,미안해.,mianhae.,對不起。（半語）,"미안해, 내가 깜빡했어.","mianhae, naega kkamppakaesseo.",對不起，我忘記了。,半語
 74,請求、道謝與道歉,基礎,禮貌,신경 쓰지 마세요.,singyeong sseuji maseyo.,別在意；不用費心。,작은 실수예요. 신경 쓰지 마세요.,jageun silsuyeyo. singyeong sseuji maseyo.,只是小失誤，別在意。,
-75,請求、道謝與道歉,基礎,正式,수고하셨습니다.,sugohasyeotseumnida.,辛苦了。,오늘 하루 수고하셨습니다.,oneul haru sugohasyeotseumnida.,今天一整天辛苦了。,工作結束、對方幫完忙時說；漢字：受苦
-76,請求、道謝與道歉,實用,禮貌,별말씀을요.,byeolmalsseumeullyo.,哪裡的話；別客氣。,별말씀을요. 제가 더 감사하죠.,byeolmalsseumeullyo. jega deo gamsahajyo.,哪裡的話，我才要謝謝你呢。,回應道謝或稱讚
+75,請求、道謝與道歉,基礎,正式,수고하셨습니다.,sugohasyeotseumnida.,辛苦了。,오늘 하루 수고하셨습니다.,oneul haru sugohasyeotseumnida.,今天一整天辛苦了。,工作結束、對方幫完忙時說；對上司、長輩要看關係和場合，保險的說法是 감사합니다；漢字：受苦
+76,請求、道謝與道歉,實用,禮貌,별말씀을요.,byeolmalsseumeuryo.,哪裡的話；別客氣。,별말씀을요. 제가 더 감사하죠.,byeolmalsseumeuryo. jega deo gamsahajyo.,哪裡的話，我才要謝謝你呢。,回應道謝或稱讚
 77,請求、道謝與道歉,實用,禮貌,좀 도와주실 수 있어요?,jom dowajusil su isseoyo?,可以幫我一下嗎？,짐이 너무 무거워요. 좀 도와주실 수 있어요?,jimi neomu mugeowoyo. jom dowajusil su isseoyo?,行李太重了，可以幫我一下嗎？,
 78,請求、道謝與道歉,實用,禮貌,제가 도와드릴까요?,jega dowadeurilkkayo?,要我幫您嗎？,짐이 많네요. 제가 도와드릴까요?,jimi manneyo. jega dowadeurilkkayo?,您東西好多，要我幫忙嗎？,文法 -드리다：為對方做事的謙讓說法
 79,請求、道謝與道歉,實用,禮貌,실례지만 하나만 물어봐도 돼요?,sillyejiman hanaman mureobwado dwaeyo?,不好意思，可以問一個問題嗎？,실례지만 하나만 물어봐도 돼요? 이 근처에 은행 있어요?,sillyejiman hanaman mureobwado dwaeyo? i geuncheoe eunhaeng isseoyo?,不好意思，可以問一下嗎？這附近有銀行嗎？,
@@ -94,26 +94,26 @@
 93,請求、道謝與道歉,進階,正式,실례했습니다.,sillyehaetseumnida.,失禮了；打擾了。,방을 잘못 들어왔네요. 실례했습니다.,bangeul jalmot deureowanneyo. sillyehaetseumnida.,我走錯房間了，不好意思。,
 94,請求、道謝與道歉,進階,禮貌,용서해 주세요.,yongseohae juseyo.,請原諒我。,한 번만 용서해 주세요.,han beonman yongseohae juseyo.,請原諒我這一次。,
 95,請求、道謝與道歉,熟練,禮貌,신세를 졌네요.,sinsereul jyeonneyo.,受你照顧了；欠你一個人情。,이번에 정말 신세를 졌네요. 고마워요.,ibeone jeongmal sinsereul jyeonneyo. gomawoyo.,這次真的受你照顧了，謝謝。,
-96,請求、道謝與道歉,熟練,正式,말씀만이라도 감사합니다.,malsseummanirado gamsahamnida.,您有這份心我就很感謝了。,괜찮아요. 말씀만이라도 감사합니다.,gwaenchanayo. malsseummanirado gamsahamnida.,不用了，您有這份心我就很感謝了。,婉拒對方的好意時說
+96,請求、道謝與道歉,熟練,正式,말씀만으로도 감사합니다.,malsseummaneurodo gamsahamnida.,您有這份心我就很感謝了。,괜찮아요. 말씀만으로도 감사합니다.,gwaenchanayo. malsseummaneurodo gamsahamnida.,不用了，您有這份心我就很感謝了。,婉拒對方的好意時說
 97,請求、道謝與道歉,熟練,正式,폐를 끼쳐서 죄송합니다.,pyereul kkichyeoseo joesonghamnida.,給您添麻煩了，真抱歉。,늦은 시간에 폐를 끼쳐서 죄송합니다.,neujeun sigane pyereul kkichyeoseo joesonghamnida.,這麼晚還打擾您，真抱歉。,
 98,請求、道謝與道歉,熟練,禮貌,마음만 받을게요.,maeumman badeulgeyo.,心意我收下了。,선물은 괜찮아요. 마음만 받을게요.,seonmureun gwaenchanayo. maeumman badeulgeyo.,禮物就不用了，心意我收下了。,婉拒禮物、好意時說
 99,請求、道謝與道歉,熟練,禮貌,사양하지 마세요.,sayanghaji maseyo.,別客氣，不要推辭。,많이 준비했어요. 사양하지 마세요.,mani junbihaesseoyo. sayanghaji maseyo.,準備了很多，別客氣。,
 100,請求、道謝與道歉,熟練,正式,진심으로 사과드립니다.,jinsimeuro sagwadeurimnida.,我誠心向您道歉。,불편을 드려서 진심으로 사과드립니다.,bulpyeoneul deuryeoseo jinsimeuro sagwadeurimnida.,造成您的不便，我誠心向您道歉。,
 101,回應與意見,入門,禮貌,네.,ne.,是；好的。,"네, 좋아요.","ne, joayo.",好啊。,回答、附和都用；也常說 예（更正式）
-102,回應與意見,入門,禮貌,아니요.,aniyo.,不是；不要。,"아니요, 괜찮아요.","aniyo, gwaenchanayo.",不了，沒關係。,
+102,回應與意見,入門,禮貌,아니요.,aniyo.,不；不是。,"아니요, 괜찮아요.","aniyo, gwaenchanayo.",不了，沒關係。,
 103,回應與意見,入門,禮貌,맞아요.,majayo.,對；沒錯。,"맞아요, 그 식당 진짜 맛있어요.","majayo, geu sikdang jinjja masisseoyo.",沒錯，那家餐廳真的很好吃。,
 104,回應與意見,入門,禮貌,좋아요.,joayo.,好；好啊。,좋아요! 같이 가요.,joayo! gachi gayo.,好啊！一起去吧。,
 105,回應與意見,入門,禮貌,알겠어요.,algesseoyo.,我知道了；好的。,알겠어요. 내일 전화할게요.,algesseoyo. naeil jeonhwahalgeyo.,好的，我明天打給你。,
 106,回應與意見,入門,禮貌,몰라요.,mollayo.,不知道。,저도 몰라요. 처음 들어요.,jeodo mollayo. cheoeum deureoyo.,我也不知道，第一次聽說。,잘 모르겠어요 比較委婉
 107,回應與意見,入門,禮貌,그래요?,geuraeyo?,是嗎？,그래요? 몰랐어요.,geuraeyo? mollasseoyo.,是嗎？我都不知道。,語調上揚是問句；下降是「好啊、是這樣啊」
 108,回應與意見,入門,禮貌,진짜요?,jinjjayo?,真的嗎？,진짜요? 언제요?,jinjjayo? eonjeyo?,真的嗎？什麼時候？,比 정말요 口語
-109,回應與意見,入門,禮貌,정말요?,jeongmallyo?,真的嗎？,정말요? 너무 잘됐네요!,jeongmallyo? neomu jaldwaenneyo!,真的嗎？太好了！,
-110,回應與意見,入門,禮貌,저도요.,jeodoyo.,我也是。,커피 좋아해요? 저도요!,keopi joahaeyo? jeodoyo!,你喜歡咖啡嗎？我也是！,
+109,回應與意見,入門,禮貌,정말요?,jeongmaryo?,真的嗎？,정말요? 너무 잘됐네요!,jeongmaryo? neomu jaldwaenneyo!,真的嗎？太好了！,標準發音 [정마료]，口語也常聽到 [정말료]
+110,回應與意見,入門,禮貌,저도요.,jeodoyo.,我也是。,저도요! 저도 커피 정말 좋아해요.,jeodoyo! jeodo keopi jeongmal joahaeyo.,我也是！我也很喜歡咖啡。,
 111,回應與意見,入門,禮貌,"아, 그렇군요.","a, geureokunyo.",啊，原來如此。,"아, 그렇군요. 이제 알겠어요.","a, geureokunyo. ije algesseoyo.",啊，原來是這樣，現在懂了。,
 112,回應與意見,入門,禮貌,잘 모르겠어요.,jal moreugesseoyo.,我不太清楚。,"글쎄요, 잘 모르겠어요.","geulsseyo, jal moreugesseoyo.",這個嘛，我不太清楚。,
 113,回應與意見,入門,禮貌,좋은 생각이에요.,joeun saenggagieyo.,好主意。,"같이 공부하는 거, 좋은 생각이에요!","gachi gongbuhaneun geo, joeun saenggagieyo!",一起讀書，好主意！,
 114,回應與意見,基礎,禮貌,글쎄요.,geulsseyo.,這個嘛…,"글쎄요, 생각해 볼게요.","geulsseyo, saenggakae bolgeyo.",這個嘛，我考慮看看。,不確定、想一下時說
-115,回應與意見,基礎,禮貌,그럼요.,geureomnyo.,當然囉。,그럼요! 걱정하지 마세요.,geureomnyo! geokjeonghaji maseyo.,當然囉！別擔心。,
+115,回應與意見,基礎,禮貌,그럼요.,geureomyo.,當然囉。,그럼요! 걱정하지 마세요.,geureomyo! geokjeonghaji maseyo.,當然囉！別擔心。,標準發音 [그러묘]，口語也常聽到 [그럼뇨]
 116,回應與意見,基礎,禮貌,물론이죠.,mullonijyo.,當然。,물론이죠. 언제든지 오세요.,mullonijyo. eonjedeunji oseyo.,當然，隨時歡迎來。,漢字：勿論
 117,回應與意見,基礎,禮貌,그렇죠.,geureochyo.,對吧；就是說啊。,그렇죠? 저도 그렇게 생각했어요.,geureochyo? jeodo geureoke saenggakaesseoyo.,對吧？我也是這麼想的。,
 118,回應與意見,基礎,禮貌,저도 그렇게 생각해요.,jeodo geureoke saenggakaeyo.,我也這麼認為。,맞아요. 저도 그렇게 생각해요.,majayo. jeodo geureoke saenggakaeyo.,沒錯，我也這麼認為。,
@@ -144,7 +144,7 @@
 143,回應與意見,進階,禮貌,좀 애매해요.,jom aemaehaeyo.,有點說不上來；有點模稜兩可。,맛있다고 하기에는 좀 애매해요.,masitdago hagieneun jom aemaehaeyo.,要說好吃嘛，又有點說不上來。,
 144,回應與意見,進階,禮貌,듣고 보니 그렇네요.,deutgo boni geureonneyo.,聽你這麼一說，好像是這樣。,듣고 보니 그렇네요. 제가 잘못 생각했어요.,deutgo boni geureonneyo. jega jalmot saenggakaesseoyo.,聽你這麼一說，好像是這樣，是我想錯了。,
 145,回應與意見,熟練,禮貌,그럴 리가요.,geureol rigayo.,不可能吧。,그럴 리가요. 아까 여기 있었는데요.,geureol rigayo. akka yeogi isseonneundeyo.,不可能吧，剛剛還在這裡啊。,
-146,回應與意見,熟練,禮貌,제 말이요.,je mariyo.,我就是說嘛。,제 말이요! 진짜 너무 비싸요.,je mariyo! jinjja neomu bissayo.,就是說啊！真的太貴了。,強烈同意對方
+146,回應與意見,熟練,禮貌,제 말이요.,je mariyo.,我就是說嘛。,제 말이요! 진짜 너무 비싸요.,je mariyo! jinjja neomu bissayo.,就是說啊！真的太貴了。,強烈同意對方；完整說法是 제 말이 그 말이에요，對朋友說 내 말이
 147,回應與意見,熟練,禮貌,일리가 있네요.,illiga inneyo.,有道理。,그 말도 일리가 있네요.,geu maldo illiga inneyo.,你這樣說也有道理。,漢字：一理
 148,回應與意見,熟練,禮貌,됐어요.,dwaesseoyo.,不用了；算了。,"됐어요, 제가 할게요.","dwaesseoyo, jega halgeyo.",算了，我自己來。,語氣可能有點冷淡，要小心用
 149,回應與意見,熟練,禮貌,장난 아니에요.,jangnan anieyo.,超誇張；不是開玩笑的。,이 집 떡볶이 장난 아니에요.,i jip tteokbokki jangnan anieyo.,這家的辣炒年糕超讚的。,好壞都能用，強調「非常」
@@ -170,12 +170,12 @@
 169,心情與關心,基礎,禮貌,기분이 좋아요.,gibuni joayo.,心情很好。,날씨가 좋아서 기분이 좋아요.,nalssiga joaseo gibuni joayo.,天氣很好，心情也很好。,漢字：氣分
 170,心情與關心,基礎,禮貌,기분이 안 좋아요.,gibuni an joayo.,心情不好。,오늘은 좀 기분이 안 좋아요.,oneureun jom gibuni an joayo.,今天心情有點不好。,
 171,心情與關心,基礎,禮貌,다행이에요.,dahaengieyo.,還好；那就好。,안 다쳤어요? 다행이에요.,an dachyeosseoyo? dahaengieyo.,沒受傷嗎？那就好。,鬆一口氣時說；漢字：多幸
-172,心情與關心,基礎,禮貌,힘내세요!,himnaeseyo!,加油！,시험 힘내세요!,siheom himnaeseyo!,考試加油！,直譯「請打起力氣」
-173,心情與關心,基礎,通用,화이팅!,hwaiting!,加油！,내일 발표 화이팅!,naeil balpyo hwaiting!,明天的報告加油！,來自英文 fighting，也寫成 파이팅
+172,心情與關心,基礎,禮貌,힘내세요!,himnaeseyo!,加油！,요즘 많이 힘들죠? 힘내세요!,yojeum mani himdeuljyo? himnaeseyo!,最近很辛苦吧？加油！,直譯「請打起力氣」；祝考試順利說 시험 잘 보세요
+173,心情與關心,基礎,通用,파이팅!,paiting!,加油！,내일 발표 파이팅!,naeil balpyo paiting!,明天的報告加油！,來自英文 fighting；標準寫法是 파이팅，口語也常說 화이팅
 174,心情與關心,基礎,禮貌,보고 싶어요.,bogo sipeoyo.,我想你；好想見你。,가족이 너무 보고 싶어요.,gajogi neomu bogo sipeoyo.,好想念家人。,
 175,心情與關心,基礎,禮貌,최고예요!,choegoyeyo!,最棒了！,이 노래 최고예요!,i norae choegoyeyo!,這首歌最棒了！,漢字：最高
 176,心情與關心,實用,禮貌,잘됐네요!,jaldwaenneyo!,太好了！,취직했어요? 정말 잘됐네요!,chwijikaesseoyo? jeongmal jaldwaenneyo!,你找到工作了？真是太好了！,替對方高興時說
-177,心情與關心,實用,禮貌,안됐네요.,andwaenneyo.,真可憐；真遺憾。,감기에 걸렸어요? 안됐네요.,gamgie geollyeosseoyo? andwaenneyo.,你感冒了？真可憐。,表示同情
+177,心情與關心,實用,禮貌,안됐네요.,andwaenneyo.,真遺憾；真替你難過。,감기에 걸렸어요? 안됐네요.,gamgie geollyeosseoyo? andwaenneyo.,你感冒了？真不好受吧。,表示同情
 178,心情與關心,實用,禮貌,속상해요.,soksanghaeyo.,好難過；好鬱悶。,시험을 망쳐서 너무 속상해요.,siheomeul mangchyeoseo neomu soksanghaeyo.,考試考砸了，好難過。,
 179,心情與關心,實用,禮貌,짜증 나요.,jjajeung nayo.,好煩。,비가 계속 와서 짜증 나요.,biga gyesok waseo jjajeung nayo.,一直下雨，好煩。,
 180,心情與關心,實用,禮貌,설레요.,seolleyo.,好期待；好心動。,내일 여행 가요. 너무 설레요.,naeil yeohaeng gayo. neomu seolleyo.,明天要去旅行，好期待。,
@@ -190,11 +190,11 @@
 189,心情與關心,進階,禮貌,실망했어요.,silmanghaesseoyo.,我很失望。,결과를 보고 좀 실망했어요.,gyeolgwareul bogo jom silmanghaesseoyo.,看到結果，有點失望。,漢字：失望
 190,心情與關心,進階,禮貌,마음이 편해요.,maeumi pyeonhaeyo.,心裡很自在。,여기 있으면 마음이 편해요.,yeogi isseumyeon maeumi pyeonhaeyo.,待在這裡心裡很自在。,
 191,心情與關心,進階,禮貌,스트레스 받아요.,seuteureseu badayo.,壓力好大。,일 때문에 스트레스 받아요.,il ttaemune seuteureseu badayo.,因為工作壓力好大。,
-192,心情與關心,進階,禮貌,자랑스러워요.,jarangseureowoyo.,我以你為榮。,우리 딸이 정말 자랑스러워요.,uri ttari jeongmal jarangseureowoyo.,我真的以我女兒為榮。,
+192,心情與關心,進階,禮貌,자랑스러워요.,jarangseureowoyo.,很驕傲；以……為榮。,우리 딸이 정말 자랑스러워요.,uri ttari jeongmal jarangseureowoyo.,我真的以我女兒為榮。,
 193,心情與關心,進階,禮貌,무슨 일 있어요?,museun il isseoyo?,發生什麼事了？,표정이 왜 그래요? 무슨 일 있어요?,pyojeongi wae geuraeyo? museun il isseoyo?,你表情怎麼了？發生什麼事了嗎？,
 194,心情與關心,進階,禮貌,많이 힘들었죠?,mani himdeureotjyo?,很辛苦吧？,혼자서 많이 힘들었죠?,honjaseo mani himdeureotjyo?,一個人很辛苦吧？,
 195,心情與關心,熟練,通用,아이고.,aigo.,唉唷；哎呀。,"아이고, 허리야.","aigo, heoriya.",唉唷，我的腰啊。,累、痛、驚訝、心疼時都會說
-196,心情與關心,熟練,半語,헐.,heol.,蛤？；傻眼。,"헐, 진짜?","heol, jinjja?",蛤，真的假的？,年輕人常用的驚訝聲，只對朋友說
+196,心情與關心,熟練,半語,헐.,heol.,蛤？；傻眼。,"헐, 진짜?","heol, jinjja?",蛤，真的假的？,驚訝、傻眼時的感嘆詞，很隨便：熟人之間或自言自語時說，正式場合、對長輩不要用
 197,心情與關心,熟練,禮貌,미치겠어요.,michigesseoyo.,快瘋了；受不了。,너무 더워서 미치겠어요.,neomu deowoseo michigesseoyo.,熱到快瘋了。,
 198,心情與關心,熟練,禮貌,마음이 아파요.,maeumi apayo.,好心疼；心好痛。,그 뉴스를 보니까 마음이 아파요.,geu nyuseureul bonikka maeumi apayo.,看到那則新聞，好心疼。,
 199,心情與關心,熟練,禮貌,기운 내세요.,giun naeseyo.,打起精神來。,너무 슬퍼하지 말고 기운 내세요.,neomu seulpeohaji malgo giun naeseyo.,別太難過，打起精神來。,
@@ -217,7 +217,7 @@
 216,時間與約定,基礎,禮貌,어디쯤이에요?,eodijjeumieyo?,你到哪裡了？,저 도착했어요. 어디쯤이에요?,jeo dochakaesseoyo. eodijjeumieyo?,我到了，你到哪了？,
 217,時間與約定,基礎,禮貌,거의 다 왔어요.,geoui da wasseoyo.,快到了。,거의 다 왔어요. 오 분만 기다려 주세요.,geoui da wasseoyo. o bunman gidaryeo juseyo.,快到了，請再等五分鐘。,分鐘用漢字數字：오 분（五分）
 218,時間與約定,基礎,禮貌,오늘 저녁에 시간 돼요?,oneul jeonyeoge sigan dwaeyo?,今天晚上有空嗎？,오늘 저녁에 시간 돼요? 같이 밥 먹어요.,oneul jeonyeoge sigan dwaeyo? gachi bap meogeoyo.,今晚有空嗎？一起吃飯吧。,
-219,時間與約定,基礎,禮貌,몇 월 며칠이에요?,myeot wol myeochirieyo?,幾月幾號？,오늘이 몇 월 며칠이에요?,oneuri myeot wol myeochirieyo?,今天是幾月幾號？,「幾號」是 며칠，不寫成 몇일
+219,時間與約定,基礎,禮貌,몇 월 며칠이에요?,myeodwol myeochirieyo?,幾月幾號？,오늘이 몇 월 며칠이에요?,oneuri myeodwol myeochirieyo?,今天是幾月幾號？,「幾號」是 며칠，不寫成 몇일；몇 월 連著唸成 [며둴]
 220,時間與約定,基礎,禮貌,무슨 요일이에요?,museun yoirieyo?,星期幾？,오늘 무슨 요일이에요?,oneul museun yoirieyo?,今天星期幾？,漢字：曜日
 221,時間與約定,基礎,禮貌,다음 주에 만나요.,daeum jue mannayo.,下週見面吧。,그럼 다음 주에 만나요.,geureom daeum jue mannayo.,那下週見。,
 222,時間與約定,基礎,禮貌,약속이 있어요.,yaksogi isseoyo.,我有約了。,"미안해요, 오늘은 약속이 있어요.","mianhaeyo, oneureun yaksogi isseoyo.",抱歉，今天我有約了。,漢字：約束
@@ -248,16 +248,16 @@
 247,時間與約定,熟練,禮貌,이번에는 꼭 지킬게요.,ibeoneneun kkok jikilgeyo.,這次一定會守約。,미안해요. 이번에는 꼭 지킬게요.,mianhaeyo. ibeoneneun kkok jikilgeyo.,對不起，這次一定會守約。,
 248,時間與約定,熟練,禮貌,딱 맞춰 왔네요.,ttak matchwo wanneyo.,你剛好準時到耶。,"와, 딱 맞춰 왔네요!","wa, ttak matchwo wanneyo!",哇，你剛好準時到！,
 249,時間與約定,熟練,禮貌,눈 깜짝할 사이에 시간이 갔어요.,nun kkamjjakal saie sigani gasseoyo.,一眨眼時間就過了。,여행이 너무 즐거워서 눈 깜짝할 사이에 시간이 갔어요.,yeohaengi neomu jeulgeowoseo nun kkamjjakal saie sigani gasseoyo.,旅行太開心了，一眨眼時間就過了。,
-250,時間與約定,熟練,禮貌,미리 말해 줘서 고마워요.,miri malhae jwoseo gomawoyo.,謝謝你提前告訴我。,늦는다고 미리 말해 줘서 고마워요.,neunneundago miri malhae jwoseo gomawoyo.,謝謝你提前告訴我會晚到。,
+250,時間與約定,熟練,禮貌,미리 말해 줘서 고마워요.,miri malhae jwoseo gomawoyo.,謝謝你提前告訴我。,늦는다고 미리 말해 줘서 고마워요.,neunneundago miri malhae jwoseo gomawoyo.,謝謝你事先告訴我你會晚到。,
 251,吃飯與點餐,入門,禮貌,여기요!,yeogiyo!,不好意思！（叫店員）,여기요! 여기 반찬 좀 더 주세요.,yeogiyo! yeogi banchan jom deo juseyo.,不好意思！這邊小菜請再給一點。,在餐廳叫店員最常用
 252,吃飯與點餐,入門,禮貌,메뉴판 좀 주세요.,menyupan jom juseyo.,請給我菜單。,"저기요, 메뉴판 좀 주세요.","jeogiyo, menyupan jom juseyo.",不好意思，請給我菜單。,
 253,吃飯與點餐,入門,禮貌,이거 주세요.,igeo juseyo.,請給我這個。,이거 주세요. 그리고 콜라도요.,igeo juseyo. geurigo kolladoyo.,請給我這個，還有可樂。,指著菜單說就可以點餐
 254,吃飯與點餐,入門,禮貌,물 좀 주세요.,mul jom juseyo.,請給我水。,"여기요, 물 좀 주세요.","yeogiyo, mul jom juseyo.",不好意思，請給我水。,很多店的水是自助的（셀프）
 255,吃飯與點餐,入門,禮貌,맛있어요!,masisseoyo!,好吃！,이 김치찌개 정말 맛있어요!,i gimchijjigae jeongmal masisseoyo!,這個泡菜鍋真好吃！,
-256,吃飯與點餐,入門,正式,잘 먹겠습니다.,jal meokgetseumnida.,我要開動了。,"와, 맛있겠다! 잘 먹겠습니다.","wa, masitgetda! jal meokgetseumnida.",哇，看起來好好吃！我開動了。,吃飯前說，別人請客時一定要說
-257,吃飯與點餐,入門,正式,잘 먹었습니다.,jal meogeotseumnida.,我吃飽了；謝謝招待。,정말 맛있었어요. 잘 먹었습니다.,jeongmal masisseosseoyo. jal meogeotseumnida.,真的很好吃，謝謝招待。,吃完、離開餐廳時說
+256,吃飯與點餐,入門,正式,잘 먹겠습니다.,jal meokgetseumnida.,我要開動了。,"와, 맛있겠다! 잘 먹겠습니다.","wa, masitgetda! jal meokgetseumnida.",哇，看起來好好吃！我開動了。,吃飯前說，表示感謝做飯或請客的人；別人請客時特別常說
+257,吃飯與點餐,入門,正式,잘 먹었습니다.,jal meogeotseumnida.,謝謝招待；我吃得很好。,정말 맛있었어요. 잘 먹었습니다.,jeongmal masisseosseoyo. jal meogeotseumnida.,真的很好吃，謝謝招待。,吃完、離開餐廳時說
 258,吃飯與點餐,入門,禮貌,배고파요.,baegopayo.,肚子餓了。,"아, 배고파요. 밥 먹으러 가요.","a, baegopayo. bap meogeureo gayo.",啊，好餓，去吃飯吧。,
-259,吃飯與點餐,入門,禮貌,배불러요.,baebulleoyo.,好飽。,많이 먹어서 배불러요.,mani meogeoseo baebulleoyo.,吃太多了，好飽。,
+259,吃飯與點餐,入門,禮貌,배불러요.,baebulleoyo.,好飽。,많이 먹어서 배불러요.,mani meogeoseo baebulleoyo.,吃了很多，好飽。,
 260,吃飯與點餐,入門,禮貌,계산해 주세요.,gyesanhae juseyo.,請幫我結帳。,"여기요, 계산해 주세요.","yeogiyo, gyesanhae juseyo.",不好意思，請幫我結帳。,很多店是到櫃台結帳；漢字：計算
 261,吃飯與點餐,入門,禮貌,두 명이요.,du myeongiyo.,兩位。,두 명이요. 창가 자리 있어요?,du myeongiyo. changga jari isseoyo?,兩位，有靠窗的位子嗎？,人數用固有數字：한 명、두 명、세 명
 262,吃飯與點餐,入門,禮貌,매워요.,maewoyo.,好辣。,이거 너무 매워요!,igeo neomu maewoyo!,這個好辣！,
@@ -267,8 +267,8 @@
 266,吃飯與點餐,基礎,禮貌,좀 더 주세요.,jom deo juseyo.,請再給我一些。,김치 좀 더 주세요.,gimchi jom deo juseyo.,泡菜請再給我一些。,韓國餐廳的小菜（반찬）通常可以免費續
 267,吃飯與點餐,基礎,禮貌,뭐가 맛있어요?,mwoga masisseoyo?,什麼比較好吃？,처음 왔는데 뭐가 맛있어요?,cheoeum wanneunde mwoga masisseoyo?,我第一次來，什麼比較好吃？,
 268,吃飯與點餐,基礎,禮貌,이거 매워요?,igeo maewoyo?,這個會辣嗎？,이거 매워요? 아이가 먹을 거예요.,igeo maewoyo? aiga meogeul geoyeyo.,這個會辣嗎？是小孩要吃的。,
-269,吃飯與點餐,基礎,禮貌,덜 맵게 해 주세요.,deol maepge hae juseyo.,請做小辣一點。,매운 거 잘 못 먹어요. 덜 맵게 해 주세요.,maeun geo jal mot meogeoyo. deol maepge hae juseyo.,我不太能吃辣，請做小辣一點。,덜＝少一點
-270,吃飯與點餐,基礎,禮貌,매운 거 잘 못 먹어요.,maeun geo jal mot meogeoyo.,我不太能吃辣。,"죄송해요, 저는 매운 거 잘 못 먹어요.","joesonghaeyo, jeoneun maeun geo jal mot meogeoyo.",不好意思，我不太能吃辣。,
+269,吃飯與點餐,基礎,禮貌,덜 맵게 해 주세요.,deol maepge hae juseyo.,請不要做那麼辣。,매운 거 잘 못 먹어요. 덜 맵게 해 주세요.,maeun geo jal mon meogeoyo. deol maepge hae juseyo.,我不太能吃辣，請不要做那麼辣。,덜＝少一點
+270,吃飯與點餐,基礎,禮貌,매운 거 잘 못 먹어요.,maeun geo jal mon meogeoyo.,我不太能吃辣。,"죄송해요, 저는 매운 거 잘 못 먹어요.","joesonghaeyo, jeoneun maeun geo jal mon meogeoyo.",不好意思，我不太能吃辣。,못 먹어요 連著唸成 [몬머거요]
 271,吃飯與點餐,基礎,禮貌,포장해 주세요.,pojanghae juseyo.,請幫我打包。,남은 거 포장해 주세요.,nameun geo pojanghae juseyo.,剩下的請幫我打包。,外帶也是 포장；漢字：包裝
 272,吃飯與點餐,基礎,禮貌,여기서 먹을 거예요.,yeogiseo meogeul geoyeyo.,我要內用。,"아니요, 여기서 먹을 거예요.","aniyo, yeogiseo meogeul geoyeyo.",不，我要在這裡吃。,
 273,吃飯與點餐,基礎,禮貌,드시고 가세요?,deusigo gaseyo?,內用嗎？（店員問）,"드시고 가세요, 가져가세요?","deusigo gaseyo, gajyeogaseyo?",內用還是外帶？,
@@ -289,11 +289,11 @@
 288,吃飯與點餐,進階,禮貌,입맛에 맞아요?,immase majayo?,合你的胃口嗎？,한국 음식이 입맛에 맞아요?,hanguk eumsigi immase majayo?,韓國菜合你的胃口嗎？,
 289,吃飯與點餐,進階,禮貌,다음엔 제가 살게요.,daeumen jega salgeyo.,下次我請。,오늘 잘 먹었어요. 다음엔 제가 살게요.,oneul jal meogeosseoyo. daeumen jega salgeyo.,今天謝謝招待，下次我請。,사다＝買，這裡是「請客」
 290,吃飯與點餐,進階,禮貌,반찬은 셀프예요?,banchaneun selpeuyeyo?,小菜是自助的嗎？,"저기요, 반찬은 셀프예요?","jeogiyo, banchaneun selpeuyeyo?",不好意思，小菜是自己拿的嗎？,셀프＝self，自助
-291,吃飯與點餐,進階,禮貌,이거 서비스예요.,igeo seobiseuyeyo.,這是招待的。,이거 서비스예요. 맛있게 드세요.,igeo seobiseuyeyo. masitge deuseyo.,這是招待的，請慢用。,韓國的「서비스」是店家免費招待
+291,吃飯與點餐,進階,禮貌,이거 서비스예요.,igeo seobiseuyeyo.,這是招待的。,이거 서비스예요. 맛있게 드세요.,igeo seobiseuyeyo. masitge deuseyo.,這是招待的，請慢用。,在餐廳、店裡說 서비스，通常是店家免費招待或贈送（一般的「服務」也叫 서비스）
 292,吃飯與點餐,進階,禮貌,배가 터질 것 같아요.,baega teojil geot gatayo.,肚子快撐破了。,너무 많이 먹어서 배가 터질 것 같아요.,neomu mani meogeoseo baega teojil geot gatayo.,吃太多，肚子快撐破了。,
 293,吃飯與點餐,進階,禮貌,한국 음식 중에 뭘 제일 좋아해요?,hanguk eumsik junge mwol jeil joahaeyo?,韓國菜裡你最喜歡什麼？,민지 씨는 한국 음식 중에 뭘 제일 좋아해요?,minji ssineun hanguk eumsik junge mwol jeil joahaeyo?,敏智，韓國菜裡你最喜歡什麼？,
 294,吃飯與點餐,進階,禮貌,맛집 추천해 줄 수 있어요?,matjip chucheonhae jul su isseoyo?,可以推薦好吃的店嗎？,이 근처 맛집 추천해 줄 수 있어요?,i geuncheo matjip chucheonhae jul su isseoyo?,可以推薦這附近好吃的店嗎？,맛집＝好吃的店
-295,吃飯與點餐,熟練,禮貌,간이 딱 맞아요.,gani ttak majayo.,鹹淡剛剛好。,국이 간이 딱 맞아요.,gugi gani ttak majayo.,湯的鹹淡剛剛好。,간＝鹹淡、調味
+295,吃飯與點餐,熟練,禮貌,간이 딱 맞아요.,gani ttak majayo.,鹹淡剛剛好。,국 간이 딱 맞아요.,guk gani ttak majayo.,湯的鹹淡剛剛好。,간＝鹹淡、調味
 296,吃飯與點餐,熟練,禮貌,제가 한 잔 따라 드릴게요.,jega han jan ttara deurilgeyo.,我幫您倒一杯。,"선배님, 제가 한 잔 따라 드릴게요.","seonbaenim, jega han jan ttara deurilgeyo.",前輩，我幫您倒一杯。,喝酒時幫長輩倒酒是禮貌
 297,吃飯與點餐,熟練,禮貌,술 잘 마셔요?,sul jal masyeoyo?,你很會喝酒嗎？,민수 씨는 술 잘 마셔요?,minsu ssineun sul jal masyeoyo?,民秀，你酒量好嗎？,
 298,吃飯與點餐,熟練,禮貌,입이 짧아요.,ibi jjalbayo.,食量小；很挑食。,우리 아이는 입이 짧아요.,uri aineun ibi jjalbayo.,我家孩子很挑食，吃得很少。,
@@ -308,7 +308,7 @@
 307,購物與付款,入門,禮貌,어서 오세요.,eoseo oseyo.,歡迎光臨。,어서 오세요! 뭘 찾으세요?,eoseo oseyo! mwol chajeuseyo?,歡迎光臨！您在找什麼？,店家常說，聽得懂就好
 308,購物與付款,入門,禮貌,그냥 볼게요.,geunyang bolgeyo.,我只是看看。,"괜찮아요, 그냥 볼게요.","gwaenchanayo, geunyang bolgeyo.",沒關係，我只是看看。,
 309,購物與付款,入門,禮貌,이걸로 할게요.,igeollo halgeyo.,我要這個。,고민했는데 이걸로 할게요.,gominhaenneunde igeollo halgeyo.,想了一下，我要這個。,
-310,購物與付款,入門,禮貌,봉투 필요 없어요.,bongtu piryo eopseoyo.,不用袋子。,봉투 필요 없어요. 가방 있어요.,bongtu piryo eopseoyo. gabang isseoyo.,不用袋子，我有包包。,韓國購物袋要另外付費
+310,購物與付款,入門,禮貌,봉투 필요 없어요.,bongtu piryo eopseoyo.,不用袋子。,봉투 필요 없어요. 가방 있어요.,bongtu piryo eopseoyo. gabang isseoyo.,不用袋子，我有包包。,不少商店的袋子要另外付費，不需要時就這樣說
 311,購物與付款,入門,禮貌,영수증 주세요.,yeongsujeung juseyo.,請給我收據。,"저기요, 영수증 주세요.","jeogiyo, yeongsujeung juseyo.",不好意思，請給我收據。,漢字：領收證
 312,購物與付款,入門,禮貌,깎아 주세요.,kkakka juseyo.,算便宜一點。,두 개 살게요. 깎아 주세요.,du gae salgeyo. kkakka juseyo.,我買兩個，算便宜一點吧。,傳統市場可以試試，一般商店不殺價
 313,購物與付款,入門,禮貌,다른 색 있어요?,dareun saek isseoyo?,有別的顏色嗎？,이거 다른 색 있어요?,igeo dareun saek isseoyo?,這個有別的顏色嗎？,
@@ -325,10 +325,10 @@
 324,購物與付款,基礎,禮貌,교환할 수 있어요?,gyohwanhal su isseoyo?,可以換貨嗎？,사이즈가 안 맞는데 교환할 수 있어요?,saijeuga an manneunde gyohwanhal su isseoyo?,尺寸不合，可以換貨嗎？,
 325,購物與付款,基礎,禮貌,선물 포장해 주세요.,seonmul pojanghae juseyo.,請幫我包成禮物。,선물할 거예요. 선물 포장해 주세요.,seonmulhal geoyeyo. seonmul pojanghae juseyo.,這是要送人的，請幫我包裝。,
 326,購物與付款,實用,禮貌,환불할 수 있어요?,hwanbulhal su isseoyo?,可以退款嗎？,영수증 있어요. 환불할 수 있어요?,yeongsujeung isseoyo. hwanbulhal su isseoyo?,我有收據，可以退款嗎？,
-327,購物與付款,實用,禮貌,다 해서 만 원이에요.,da haeseo man wonieyo.,總共一萬韓元。,"네, 다 해서 만 원이에요.","ne, da haeseo man wonieyo.",好的，總共一萬韓元。,一萬直接說 만，不說 일만
+327,購物與付款,實用,禮貌,다 해서 만 원이에요.,da haeseo man wonieyo.,總共一萬韓元。,"네, 다 해서 만 원이에요.","ne, da haeseo man wonieyo.",好的，總共一萬韓元。,一萬平常直接說 만（만 원）；일만 원 多半是正式讀數字時才說
 328,購物與付款,實用,禮貌,좀 더 싼 거 있어요?,jom deo ssan geo isseoyo?,有便宜一點的嗎？,예쁜데 좀 비싸네요. 좀 더 싼 거 있어요?,yeppeunde jom bissaneyo. jom deo ssan geo isseoyo?,很好看，可是有點貴，有便宜一點的嗎？,
 329,購物與付款,實用,禮貌,원 플러스 원이에요?,won peulleoseu wonieyo?,是買一送一嗎？,이 음료수 원 플러스 원이에요?,i eumnyosu won peulleoseu wonieyo?,這個飲料是買一送一嗎？,便利商店常寫 1+1
-330,購物與付款,實用,禮貌,인기 많은 게 뭐예요?,ingi maneun ge mwoyeyo?,哪個最受歡迎？,여기서 인기 많은 게 뭐예요?,yeogiseo ingi maneun ge mwoyeyo?,這裡最受歡迎的是哪個？,漢字：人氣
+330,購物與付款,實用,禮貌,인기 많은 게 뭐예요?,ingi maneun ge mwoyeyo?,什麼比較受歡迎？,여기서 인기 많은 게 뭐예요?,yeogiseo ingi maneun ge mwoyeyo?,這裡什麼比較受歡迎？,漢字：人氣
 331,購物與付款,實用,禮貌,다른 거 보여 주세요.,dareun geo boyeo juseyo.,請給我看看別的。,이건 별로예요. 다른 거 보여 주세요.,igeon byeolloyeyo. dareun geo boyeo juseyo.,這個不太喜歡，請給我看看別的。,
 332,購物與付款,實用,禮貌,잘 어울려요.,jal eoullyeoyo.,很適合你。,그 옷 정말 잘 어울려요.,geu ot jeongmal jal eoullyeoyo.,那件衣服很適合你。,
 333,購物與付款,實用,禮貌,좀 생각해 볼게요.,jom saenggakae bolgeyo.,我再考慮一下。,좀 생각해 볼게요. 다시 올게요.,jom saenggakae bolgeyo. dasi olgeyo.,我再考慮一下，會再來。,
@@ -353,7 +353,7 @@
 352,交通、問路與旅行,入門,禮貌,여기가 어디예요?,yeogiga eodiyeyo?,這裡是哪裡？,길을 잃었어요. 여기가 어디예요?,gireul ireosseoyo. yeogiga eodiyeyo?,我迷路了，這裡是哪裡？,
 353,交通、問路與旅行,入門,禮貌,지하철역이 어디예요?,jihacheollyeogi eodiyeyo?,地鐵站在哪裡？,실례합니다. 지하철역이 어디예요?,sillyehamnida. jihacheollyeogi eodiyeyo?,不好意思，地鐵站在哪裡？,
 354,交通、問路與旅行,入門,禮貌,이 근처에 편의점 있어요?,i geuncheoe pyeonuijeom isseoyo?,這附近有便利商店嗎？,"저기요, 이 근처에 편의점 있어요?","jeogiyo, i geuncheoe pyeonuijeom isseoyo?",不好意思，這附近有便利商店嗎？,
-355,交通、問路與旅行,入門,禮貌,여기로 가 주세요.,yeogiro ga juseyo.,請到這裡。,"기사님, 여기로 가 주세요.","gisanim, yeogiro ga juseyo.",司機先生，請到這裡。,給計程車司機看地址時說；기사님＝司機先生
+355,交通、問路與旅行,入門,禮貌,여기로 가 주세요.,yeogiro ga juseyo.,請到這裡。,"기사님, 여기로 가 주세요.","gisanim, yeogiro ga juseyo.",司機，請到這裡。,給計程車司機看地址時說；기사님＝司機（尊稱）
 356,交通、問路與旅行,入門,禮貌,여기서 세워 주세요.,yeogiseo sewo juseyo.,請在這裡停車。,다 왔어요. 여기서 세워 주세요.,da wasseoyo. yeogiseo sewo juseyo.,到了，請在這裡停車。,
 357,交通、問路與旅行,入門,禮貌,얼마나 걸려요?,eolmana geollyeoyo?,要多久？,명동까지 얼마나 걸려요?,myeongdongkkaji eolmana geollyeoyo?,到明洞要多久？,
 358,交通、問路與旅行,入門,禮貌,길을 잃었어요.,gireul ireosseoyo.,我迷路了。,도와주세요. 길을 잃었어요.,dowajuseyo. gireul ireosseoyo.,請幫幫我，我迷路了。,
@@ -376,12 +376,12 @@
 375,交通、問路與旅行,基礎,禮貌,택시 어디서 타요?,taeksi eodiseo tayo?,計程車在哪裡搭？,공항 가는 택시 어디서 타요?,gonghang ganeun taeksi eodiseo tayo?,去機場的計程車在哪裡搭？,
 376,交通、問路與旅行,實用,禮貌,다음 역에서 내려요.,daeum yeogeseo naeryeoyo.,在下一站下車。,우리 다음 역에서 내려요.,uri daeum yeogeseo naeryeoyo.,我們在下一站下車。,
 377,交通、問路與旅行,實用,禮貌,내릴게요!,naerilgeyo!,我要下車！,"잠깐만요, 내릴게요!","jamkkanmanyo, naerilgeyo!",等一下，我要下車！,公車、地鐵人很多時說
-378,交通、問路與旅行,實用,禮貌,이 자리 비었어요?,i jari bieosseoyo?,這個位子有人坐嗎？,실례지만 이 자리 비었어요?,sillyejiman i jari bieosseoyo?,不好意思，這個位子有人坐嗎？,直譯「這個位子空著嗎？」
+378,交通、問路與旅行,實用,禮貌,이 자리 비었어요?,i jari bieosseoyo?,這個位子是空的嗎？,실례지만 이 자리 비었어요?,sillyejiman i jari bieosseoyo?,不好意思，這個位子是空的嗎？,對方回答 네＝是空的，可以坐；有人坐會說 자리 있어요
 379,交通、問路與旅行,實用,禮貌,지도에서 보여 주시겠어요?,jidoeseo boyeo jusigesseoyo?,可以在地圖上指給我看嗎？,잘 모르겠어요. 지도에서 보여 주시겠어요?,jal moreugesseoyo. jidoeseo boyeo jusigesseoyo?,我不太清楚，可以在地圖上指給我看嗎？,
 380,交通、問路與旅行,實用,禮貌,길 좀 물어봐도 될까요?,gil jom mureobwado doelkkayo?,可以問一下路嗎？,실례합니다. 길 좀 물어봐도 될까요?,sillyehamnida. gil jom mureobwado doelkkayo?,不好意思，可以問一下路嗎？,
 381,交通、問路與旅行,實用,禮貌,여기서 멀어요?,yeogiseo meoreoyo?,離這裡遠嗎？,남산타워는 여기서 멀어요?,namsantawoneun yeogiseo meoreoyo?,南山塔離這裡遠嗎？,
 382,交通、問路與旅行,實用,禮貌,체크아웃은 몇 시예요?,chekeuauseun myeot siyeyo?,幾點退房？,내일 체크아웃은 몇 시예요?,naeil chekeuauseun myeot siyeyo?,明天幾點退房？,
-383,交通、問路與旅行,實用,禮貌,방에 문제가 있어요.,bange munjega isseoyo.,房間有問題。,에어컨이 안 돼요. 방에 문제가 있어요.,eeokeoni an dwaeyo. bange munjega isseoyo.,冷氣不會動，房間有問題。,
+383,交通、問路與旅行,實用,禮貌,방에 문제가 있어요.,bange munjega isseoyo.,房間有問題。,에어컨이 안 돼요. 방에 문제가 있어요.,eeokeoni an dwaeyo. bange munjega isseoyo.,冷氣不能用，房間有問題。,
 384,交通、問路與旅行,實用,禮貌,관광 안내소가 어디예요?,gwangwang annaesoga eodiyeyo?,遊客服務中心在哪裡？,지도가 필요해요. 관광 안내소가 어디예요?,jidoga piryohaeyo. gwangwang annaesoga eodiyeyo?,我需要地圖，遊客服務中心在哪裡？,漢字：觀光案內所
 385,交通、問路與旅行,實用,禮貌,막차가 몇 시예요?,makchaga myeot siyeyo?,末班車是幾點？,지하철 막차가 몇 시예요?,jihacheol makchaga myeot siyeyo?,地鐵末班車是幾點？,
 386,交通、問路與旅行,實用,禮貌,공항까지 얼마예요?,gonghangkkaji eolmayeyo?,到機場多少錢？,택시로 공항까지 얼마예요?,taeksiro gonghangkkaji eolmayeyo?,搭計程車到機場要多少錢？,
@@ -397,12 +397,12 @@
 396,交通、問路與旅行,熟練,禮貌,길치예요.,gilchiyeyo.,我是路痴。,저는 길치예요. 같이 가 줄 수 있어요?,jeoneun gilchiyeyo. gachi ga jul su isseoyo?,我是路痴，可以陪我一起去嗎？,
 397,交通、問路與旅行,熟練,禮貌,경치가 끝내줘요.,gyeongchiga kkeunnaejwoyo.,風景超讚。,여기 경치가 끝내줘요!,yeogi gyeongchiga kkeunnaejwoyo!,這裡的風景超讚！,끝내주다：口語「好得不得了」
 398,交通、問路與旅行,熟練,禮貌,여기 줄 서는 거예요?,yeogi jul seoneun geoyeyo?,這裡是在排隊嗎？,"저기요, 여기 줄 서는 거예요?","jeogiyo, yeogi jul seoneun geoyeyo?",不好意思，這裡是在排隊嗎？,
-399,交通、問路與旅行,熟練,禮貌,시간이 빠듯해요.,sigani ppadeutaeyo.,時間很趕。,비행기 시간이 빠듯해요. 서둘러요!,bihaenggi sigani ppadeutaeyo. seodulleoyo!,離班機時間很趕，快一點！,
+399,交通、問路與旅行,熟練,禮貌,시간이 빠듯해요.,sigani ppadeutaeyo.,時間很趕。,비행기 출발까지 시간이 빠듯해요. 서둘러요!,bihaenggi chulbalkkaji sigani ppadeutaeyo. seodulleoyo!,離班機起飛時間很趕，快一點！,
 400,交通、問路與旅行,熟練,禮貌,여권을 두고 왔어요.,yeogwoneul dugo wasseoyo.,我把護照忘在那裡了。,"어떡해요, 호텔에 여권을 두고 왔어요.","eotteokaeyo, hotere yeogwoneul dugo wasseoyo.",怎麼辦，我把護照忘在飯店了。,漢字：旅券
 401,電話、訊息與網路,入門,禮貌,여보세요?,yeoboseyo?,喂？,여보세요? 민지 씨예요?,yeoboseyo? minji ssiyeyo?,喂？是敏智嗎？,接、打電話時說
 402,電話、訊息與網路,入門,禮貌,전화번호가 뭐예요?,jeonhwabeonhoga mwoyeyo?,你的電話號碼是多少？,전화번호가 뭐예요? 제가 연락할게요.,jeonhwabeonhoga mwoyeyo? jega yeollakalgeyo.,你的電話幾號？我再聯絡你。,漢字：電話番號
-403,電話、訊息與網路,入門,禮貌,카톡 있어요?,katok isseoyo?,你有 KakaoTalk 嗎？,카톡 있어요? 친구 추가할게요.,katok isseoyo? chingu chugahalgeyo.,你有 KakaoTalk 嗎？我加你好友。,카톡＝韓國最常用的通訊 App
-404,電話、訊息與網路,入門,禮貌,문자 보낼게요.,munja bonaelgeyo.,我傳簡訊給你。,이따가 주소 문자 보낼게요.,ittaga juso munja bonaelgeyo.,待會我把地址傳簡訊給你。,漢字：文字
+403,電話、訊息與網路,入門,禮貌,카톡 있어요?,katok isseoyo?,你有 KakaoTalk 嗎？,카톡 있어요? 친구 추가할게요.,katok isseoyo? chingu chugahalgeyo.,你有 KakaoTalk 嗎？我加你好友。,카톡＝카카오톡（KakaoTalk）的簡稱，韓國很普遍的通訊 App
+404,電話、訊息與網路,入門,禮貌,문자 보낼게요.,munja bonaelgeyo.,我傳簡訊給你。,도착하면 문자 보낼게요.,dochakamyeon munja bonaelgeyo.,我到了再傳簡訊給你。,漢字：文字
 405,電話、訊息與網路,入門,禮貌,연락할게요.,yeollakalgeyo.,我會聯絡你。,도착하면 연락할게요.,dochakamyeon yeollakalgeyo.,到了我會聯絡你。,漢字：連絡
 406,電話、訊息與網路,入門,禮貌,나중에 다시 전화할게요.,najunge dasi jeonhwahalgeyo.,我晚點再打給你。,지금 바빠서 나중에 다시 전화할게요.,jigeum bappaseo najunge dasi jeonhwahalgeyo.,我現在在忙，晚點再打給你。,
 407,電話、訊息與網路,入門,禮貌,잘 안 들려요.,jal an deullyeoyo.,聽不太清楚。,여보세요? 잘 안 들려요.,yeoboseyo? jal an deullyeoyo.,喂？聽不太清楚。,
@@ -427,7 +427,7 @@
 426,電話、訊息與網路,實用,禮貌,왜 전화 안 받아요?,wae jeonhwa an badayo?,你怎麼不接電話？,몇 번이나 했는데 왜 전화 안 받아요?,myeot beonina haenneunde wae jeonhwa an badayo?,打了好幾次，你怎麼都不接？,
 427,電話、訊息與網路,實用,禮貌,전화 끊을게요.,jeonhwa kkeuneulgeyo.,那我先掛了。,그럼 전화 끊을게요. 들어가세요.,geureom jeonhwa kkeuneulgeyo. deureogaseyo.,那我先掛電話了，再見。,
 428,電話、訊息與網路,實用,禮貌,아까 전화했었어요.,akka jeonhwahaesseosseoyo.,我剛剛有打給你。,아까 전화했었어요. 못 받았어요?,akka jeonhwahaesseosseoyo. mot badasseoyo?,我剛剛有打給你，你沒接到嗎？,
-429,電話、訊息與網路,實用,禮貌,톡 보낼게요.,tok bonaelgeyo.,我傳訊息給你。,자세한 건 톡 보낼게요.,jasehan geon tok bonaelgeyo.,詳細的我再傳訊息給你。,톡＝카톡訊息
+429,電話、訊息與網路,實用,禮貌,톡 보낼게요.,tok bonaelgeyo.,我傳訊息給你。,집에 가서 톡 보낼게요.,jibe gaseo tok bonaelgeyo.,我回家再傳訊息給你。,톡＝카톡訊息
 430,電話、訊息與網路,實用,禮貌,단톡방 만들게요.,dantokbang mandeulgeyo.,我來開群組。,여행 단톡방 만들게요.,yeohaeng dantokbang mandeulgeyo.,我來開一個旅行群組。,단톡방＝團體聊天室
 431,電話、訊息與網路,實用,禮貌,번호가 바뀌었어요.,beonhoga bakkwieosseoyo.,我換號碼了。,저 번호가 바뀌었어요. 저장해 주세요.,jeo beonhoga bakkwieosseoyo. jeojanghae juseyo.,我換號碼了，請存一下。,
 432,電話、訊息與網路,實用,禮貌,인터넷이 느려요.,inteonesi neuryeoyo.,網路很慢。,여기 인터넷이 느려요. 사진이 안 올라가요.,yeogi inteonesi neuryeoyo. sajini an ollagayo.,這裡網路很慢，照片傳不上去。,
@@ -441,15 +441,15 @@
 440,電話、訊息與網路,進階,禮貌,메시지 잘 받았어요.,mesiji jal badasseoyo.,訊息收到了。,메시지 잘 받았어요. 고마워요.,mesiji jal badasseoyo. gomawoyo.,訊息收到了，謝謝。,
 441,電話、訊息與網路,進階,禮貌,확인하고 답장할게요.,hwaginhago dapjanghalgeyo.,我確認後再回你。,지금 회의 중이에요. 확인하고 답장할게요.,jigeum hoeui jungieyo. hwaginhago dapjanghalgeyo.,我現在在開會，確認後再回你。,
 442,電話、訊息與網路,進階,禮貌,알림이 안 와요.,allimi an wayo.,收不到通知。,이 앱은 알림이 안 와요.,i aebeun allimi an wayo.,這個 App 收不到通知。,
-443,電話、訊息與網路,進階,禮貌,스팸 전화예요.,seupaem jeonhwayeyo.,是廣告電話。,받지 마세요. 스팸 전화예요.,batji maseyo. seupaem jeonhwayeyo.,別接，是廣告電話。,
+443,電話、訊息與網路,進階,禮貌,스팸 전화예요.,seupaem jeonhwayeyo.,是垃圾電話。,받지 마세요. 스팸 전화예요.,batji maseyo. seupaem jeonhwayeyo.,別接，是垃圾電話。,스팸 전화＝推銷、詐騙等不想接的電話
 444,電話、訊息與網路,進階,禮貌,프로필 사진 바꿨어요?,peuropil sajin bakkwosseoyo?,你換大頭貼了？,프로필 사진 바꿨어요? 예뻐요!,peuropil sajin bakkwosseoyo? yeppeoyo!,你換大頭貼了？很好看！,
-445,電話、訊息與網路,熟練,禮貌,읽씹했어요.,ikssipaesseoyo.,已讀不回。,메시지를 보냈는데 읽씹했어요.,mesijireul bonaenneunde ikssipaesseoyo.,我傳了訊息，他卻已讀不回。,網路用語：읽고 씹다（讀了卻不理）
+445,電話、訊息與網路,熟練,禮貌,읽씹했어요.,ikssipaesseoyo.,已讀不回。,메시지를 보냈는데 읽씹했어요.,mesijireul bonaenneunde ikssipaesseoyo.,我傳了訊息，他卻已讀不回。,網路用語：읽고 씹다（讀了卻不理）；很隨便、帶抱怨的語氣，正式場合不要用
 446,電話、訊息與網路,熟練,禮貌,폰 좀 그만 봐요.,pon jom geuman bwayo.,別再看手機了。,밥 먹을 때는 폰 좀 그만 봐요.,bap meogeul ttaeneun pon jom geuman bwayo.,吃飯的時候別再看手機了。,폰＝手機（口語）
-447,電話、訊息與網路,熟練,禮貌,연락 좀 자주 해요.,yeollak jom jaju haeyo.,要常常聯絡喔。,한국 가도 연락 좀 자주 해요.,hanguk gado yeollak jom jaju haeyo.,回韓國後也要常常聯絡喔。,
+447,電話、訊息與網路,熟練,禮貌,연락 좀 자주 해요.,yeollak jom jaju haeyo.,要常常聯絡喔。,한국 가도 연락 좀 자주 해요.,hanguk gado yeollak jom jaju haeyo.,去韓國以後也要常常聯絡喔。,
 448,電話、訊息與網路,熟練,禮貌,데이터가 다 떨어졌어요.,deiteoga da tteoreojyeosseoyo.,流量用完了。,이번 달 데이터가 다 떨어졌어요.,ibeon dal deiteoga da tteoreojyeosseoyo.,這個月的流量用完了。,
 449,電話、訊息與網路,熟練,禮貌,인증 번호가 안 와요.,injeung beonhoga an wayo.,收不到驗證碼。,회원 가입하는데 인증 번호가 안 와요.,hoewon gaipaneunde injeung beonhoga an wayo.,註冊會員時收不到驗證碼。,漢字：認證番號
 450,電話、訊息與網路,熟練,禮貌,이모티콘이 너무 귀여워요.,imotikoni neomu gwiyeowoyo.,貼圖好可愛。,민지 씨가 보낸 이모티콘이 너무 귀여워요.,minji ssiga bonaen imotikoni neomu gwiyeowoyo.,敏智傳的貼圖好可愛。,이모티콘＝聊天貼圖
-451,學韓語與溝通,入門,禮貌,한국어 잘 못해요.,hangugeo jal motaeyo.,我韓語不太好。,"죄송해요, 한국어 잘 못해요.","joesonghaeyo, hangugeo jal motaeyo.",抱歉，我韓語不太好。,잘 못해요＝不太會；連寫的 잘못하다 是「做錯」
+451,學韓語與溝通,入門,禮貌,한국어 잘 못해요.,hangugeo jal motaeyo.,我韓語不太好。,"죄송해요, 한국어 잘 못해요.","joesonghaeyo, hangugeo jal motaeyo.",抱歉，我韓語不太好。,잘 못해요＝不太會（也可以說 잘하지 못해요）；連寫的 잘못하다 是「做錯」
 452,學韓語與溝通,入門,禮貌,천천히 말해 주세요.,cheoncheonhi malhae juseyo.,請說慢一點。,죄송하지만 천천히 말해 주세요.,joesonghajiman cheoncheonhi malhae juseyo.,不好意思，請說慢一點。,
 453,學韓語與溝通,入門,禮貌,다시 한번 말해 주세요.,dasi hanbeon malhae juseyo.,請再說一次。,잘 못 들었어요. 다시 한번 말해 주세요.,jal mot deureosseoyo. dasi hanbeon malhae juseyo.,我沒聽清楚，請再說一次。,
 454,學韓語與溝通,入門,禮貌,이해했어요.,ihaehaesseoyo.,我懂了。,"아, 이제 이해했어요.","a, ije ihaehaesseoyo.",啊，現在懂了。,漢字：理解
@@ -467,13 +467,13 @@
 466,學韓語與溝通,基礎,禮貌,어떻게 읽어요?,eotteoke ilgeoyo?,怎麼唸？,이 글자 어떻게 읽어요?,i geulja eotteoke ilgeoyo?,這個字怎麼唸？,
 467,學韓語與溝通,基礎,禮貌,어떻게 써요?,eotteoke sseoyo?,怎麼寫？,이 단어 어떻게 써요?,i daneo eotteoke sseoyo?,這個單字怎麼寫？,
 468,學韓語與溝通,基礎,禮貌,맞게 말했어요?,matge malhaesseoyo?,我說得對嗎？,제가 맞게 말했어요? 틀리면 알려 주세요.,jega matge malhaesseoyo? teullimyeon allyeo juseyo.,我說對了嗎？錯了請告訴我。,
-469,學韓語與溝通,基礎,禮貌,틀리면 고쳐 주세요.,teullimyeon gochyeo juseyo.,說錯了請幫我糾正。,제 한국어 틀리면 고쳐 주세요.,je hangugeo teullimyeon gochyeo juseyo.,我的韓文說錯了請幫我糾正。,
+469,學韓語與溝通,基礎,禮貌,틀리면 고쳐 주세요.,teullimyeon gochyeo juseyo.,說錯了請幫我糾正。,제가 말하다가 틀리면 고쳐 주세요.,jega malhadaga teullimyeon gochyeo juseyo.,我說錯的話，請幫我糾正。,
 470,學韓語與溝通,基礎,禮貌,무슨 말인지 알겠어요.,museun marinji algesseoyo.,我懂你的意思。,"아, 무슨 말인지 알겠어요.","a, museun marinji algesseoyo.",啊，我懂你的意思了。,
 471,學韓語與溝通,基礎,禮貌,중국어 할 줄 알아요?,junggugeo hal jul arayo?,你會說中文嗎？,혹시 중국어 할 줄 알아요?,hoksi junggugeo hal jul arayo?,請問你會說中文嗎？,
 472,學韓語與溝通,基礎,禮貌,메모해도 돼요?,memohaedo dwaeyo?,可以記下來嗎？,"잠깐만요, 메모해도 돼요?","jamkkanmanyo, memohaedo dwaeyo?",等一下，我可以記下來嗎？,
-473,學韓語與溝通,基礎,禮貌,따라 해 보세요.,ttara hae boseyo.,跟著唸唸看。,제가 먼저 할게요. 따라 해 보세요.,jega meonjeo halgeyo. ttara hae boseyo.,我先唸，你跟著唸唸看。,上課時老師常說
+473,學韓語與溝通,基礎,禮貌,따라 해 보세요.,ttara hae boseyo.,跟著做做看；跟著唸唸看。,제가 먼저 할게요. 따라 해 보세요.,jega meonjeo halgeyo. ttara hae boseyo.,我先唸，你跟著唸唸看。,上課時老師常說
 474,學韓語與溝通,基礎,禮貌,숙제 다 했어요?,sukje da haesseoyo?,作業都寫完了嗎？,숙제 다 했어요? 내일까지예요.,sukje da haesseoyo? naeilkkajiyeyo.,作業寫完了嗎？明天要交。,漢字：宿題
-475,學韓語與溝通,基礎,禮貌,시험 잘 봤어요?,siheom jal bwasseoyo?,考試考得好嗎？,어제 시험 잘 봤어요?,eoje siheom jal bwasseoyo?,昨天的考試考得好嗎？,考試用 보다（看）
+475,學韓語與溝通,基礎,禮貌,시험 잘 봤어요?,siheom jal bwasseoyo?,考試考得好嗎？,어제 시험 잘 봤어요?,eoje siheom jal bwasseoyo?,昨天的考試考得好嗎？,「考試」用 보다：시험을 보다＝參加考試（字面是「看」）
 476,學韓語與溝通,實用,禮貌,한국어 공부한 지 삼 개월 됐어요.,hangugeo gongbuhan ji sam gaewol dwaesseoyo.,我學韓文三個月了。,저는 한국어 공부한 지 삼 개월 됐어요.,jeoneun hangugeo gongbuhan ji sam gaewol dwaesseoyo.,我學韓文三個月了。,文法 -ㄴ 지 ～ 됐어요：做～已經多久了
 477,學韓語與溝通,實用,禮貌,쉬운 말로 설명해 주세요.,swiun mallo seolmyeonghae juseyo.,請用簡單的話解釋。,너무 어려워요. 쉬운 말로 설명해 주세요.,neomu eoryeowoyo. swiun mallo seolmyeonghae juseyo.,太難了，請用簡單的話解釋。,漢字：說明
 478,學韓語與溝通,實用,禮貌,예를 들어 주세요.,yereul deureo juseyo.,請舉個例子。,잘 모르겠어요. 예를 들어 주세요.,jal moreugesseoyo. yereul deureo juseyo.,我不太懂，請舉個例子。,
@@ -488,14 +488,14 @@
 487,學韓語與溝通,進階,禮貌,받침 발음이 헷갈려요.,batchim bareumi hetgallyeoyo.,收尾音的發音好容易搞混。,아직도 받침 발음이 헷갈려요.,ajikdo batchim bareumi hetgallyeoyo.,收尾音的發音我還是很容易搞混。,받침＝字下面的收尾音
 488,學韓語與溝通,進階,禮貌,자막 없이 드라마를 보고 싶어요.,jamak eopsi deuramareul bogo sipeoyo.,我想不看字幕看韓劇。,언젠가 자막 없이 드라마를 보고 싶어요.,eonjenga jamak eopsi deuramareul bogo sipeoyo.,總有一天，我想不看字幕看韓劇。,
 489,學韓語與溝通,進階,禮貌,꾸준히 연습하면 돼요.,kkujunhi yeonseupamyeon dwaeyo.,持續練習就好。,걱정 마세요. 꾸준히 연습하면 돼요.,geokjeong maseyo. kkujunhi yeonseupamyeon dwaeyo.,別擔心，持續練習就好。,
-490,學韓語與溝通,進階,禮貌,말이 너무 빨라서 못 알아들었어요.,mari neomu ppallaseo mot aradeureosseoyo.,說太快了，我沒聽懂。,"죄송해요, 말이 너무 빨라서 못 알아들었어요.","joesonghaeyo, mari neomu ppallaseo mot aradeureosseoyo.",抱歉，你說太快了，我沒聽懂。,
+490,學韓語與溝通,進階,禮貌,말이 너무 빨라서 못 알아들었어요.,mari neomu ppallaseo modaradeureosseoyo.,說太快了，我沒聽懂。,"죄송해요, 말이 너무 빨라서 못 알아들었어요.","joesonghaeyo, mari neomu ppallaseo modaradeureosseoyo.",抱歉，你說太快了，我沒聽懂。,못 알아들었어요 連著唸成 [모다라드러써요]
 491,學韓語與溝通,進階,禮貌,사투리예요?,saturiyeyo?,是方言嗎？,그 말 처음 들어요. 사투리예요?,geu mal cheoeum deureoyo. saturiyeyo?,那句話我第一次聽到，是方言嗎？,
 492,學韓語與溝通,進階,禮貌,이럴 때 뭐라고 해요?,ireol ttae mworago haeyo?,這種時候要說什麼？,친구가 이사했어요. 이럴 때 뭐라고 해요?,chinguga isahaesseoyo. ireol ttae mworago haeyo?,朋友搬家了，這種時候要說什麼？,
-493,學韓語與溝通,進階,禮貌,한국어 능력 시험을 볼 거예요.,hangugeo neungnyeok siheomeul bol geoyeyo.,我要考韓語能力檢定。,내년에 한국어 능력 시험을 볼 거예요.,naenyeone hangugeo neungnyeok siheomeul bol geoyeyo.,明年我要考韓語能力檢定（TOPIK）。,
+493,學韓語與溝通,進階,禮貌,한국어 능력 시험을 볼 거예요.,hangugeo neungnyeok siheomeul bol geoyeyo.,我要考韓語能力檢定。,내년에 한국어 능력 시험을 볼 거예요.,naenyeone hangugeo neungnyeok siheomeul bol geoyeyo.,明年我要考韓語能力檢定（TOPIK）。,正式名稱常連寫成 한국어능력시험，簡稱 TOPIK（토픽）
 494,學韓語與溝通,進階,禮貌,공부할수록 재미있어요.,gongbuhalsurok jaemiisseoyo.,越學越有趣。,한국어는 공부할수록 재미있어요.,hangugeoneun gongbuhalsurok jaemiisseoyo.,韓文越學越有趣。,文法 -ㄹ수록：越～越～
-495,學韓語與溝通,熟練,禮貌,공부가 머리에 안 들어와요.,gongbuga meorie an deureowayo.,書都讀不進去。,너무 피곤해서 공부가 머리에 안 들어와요.,neomu pigonhaeseo gongbuga meorie an deureowayo.,太累了，書都讀不進去。,
+495,學韓語與溝通,熟練,禮貌,공부해도 머리에 안 들어와요.,gongbuhaedo meorie an deureowayo.,怎麼讀都讀不進去。,너무 피곤해서 공부해도 머리에 안 들어와요.,neomu pigonhaeseo gongbuhaedo meorie an deureowayo.,太累了，怎麼讀都讀不進去。,
 496,學韓語與溝通,熟練,禮貌,입에 안 붙어요.,ibe an buteoyo.,還說不順口。,이 표현은 아직 입에 안 붙어요.,i pyohyeoneun ajik ibe an buteoyo.,這個說法我還說不順口。,
 497,學韓語與溝通,熟練,禮貌,귀가 트였어요.,gwiga teuyeosseoyo.,耳朵開竅了。,드라마를 많이 봐서 귀가 트였어요.,deuramareul mani bwaseo gwiga teuyeosseoyo.,看了很多韓劇，耳朵開竅了。,聽力突然變好時說
 498,學韓語與溝通,熟練,禮貌,감을 잡았어요.,gameul jabasseoyo.,抓到感覺了。,이제 발음 감을 잡았어요.,ije bareum gameul jabasseoyo.,現在抓到發音的感覺了。,
 499,學韓語與溝通,熟練,禮貌,콩글리시예요.,konggeullisiyeyo.,是韓式英文。,"""핸드폰""은 콩글리시예요.","""haendeupon""eun konggeullisiyeyo.",「핸드폰（手機）」是韓式英文。,
-500,學韓語與溝通,熟練,禮貌,한국 사람 다 됐네요.,hanguk saram da dwaenneyo.,你根本就是韓國人了。,김치를 잘 먹네요. 한국 사람 다 됐네요!,gimchireul jal meongneyo. hanguk saram da dwaenneyo!,你泡菜吃得這麼習慣，根本就是韓國人了！,
+500,學韓語與溝通,熟練,禮貌,한국 사람 다 됐네요.,hanguk saram da dwaenneyo.,你簡直變成韓國人了。,김치를 잘 먹네요. 한국 사람 다 됐네요!,gimchireul jal meongneyo. hanguk saram da dwaenneyo!,你很會吃泡菜耶，簡直像韓國人一樣！,稱讚外國人很融入韓國生活的玩笑話，熟人之間說
