@@ -64,7 +64,7 @@ out = ['/* 日常韓語片語 500：資料（自動產生，請勿手改；來�
 open(os.path.join(ROOT, 'data.js'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 os.makedirs(os.path.join(ROOT, 'data'), exist_ok=True)
 with open(os.path.join(ROOT, 'data', 'phrases.csv'), 'w', encoding='utf-8-sig', newline='') as fo:
-    w = csv.writer(fo); w.writerow(['編號','情境','級別','語氣','韓文','羅馬拼音','中文','例句','例句拼音','例句中文','小提醒'])
+    w = csv.writer(fo, lineterminator='\n'); w.writerow(['編號','情境','級別','語氣','韓文','羅馬拼音','中文','例句','例句拼音','例句中文','小提醒'])
     cz = {c: z for _, c, z, _ in CATS}
     for x in PH: w.writerow([x[0], cz[x[1]], LEVELS[x[2]-1]['zh'], TONES[x[9]]['zh'], x[3], x[4], x[5], x[6], x[7], x[8], x[10]])
 fx = os.path.join(ROOT, 'tests', 'fixtures', 'ids_v1.json')
