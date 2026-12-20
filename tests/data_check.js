@@ -1,0 +1,38 @@
+// 資料檢查：500 個片語、五級、十種情境各 50 個、沒有重複、編號不變、欄位完整、羅馬拼音、語氣標籤、例句填空、中文用台灣常用字、字母頁資料
+const fs = require('fs'), vm = require('vm'), path = require('path');
+const dir = process.argv[2] || '..';
+const window = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, 'data.js'), 'utf8'), { window });
+let fail = 0; const ok = (c, m) => { if (!c) { fail++; console.log('✗ ' + m) } else console.log('✓ ' + m) };
+const P = window.PH;
+ok(P.length === 500, `片語 500 個（${P.length}）`);
+ok(window.LEVELS.map(l => l.zh).join() === '入門,基礎,實用,進階,熟練', '五級：入門、基礎、實用、進階、熟練');
+const lv = [1, 2, 3, 4, 5].map(n => P.filter(r => r[2] === n).length);
+ok(lv.every(n => n >= 50) && lv[0] >= lv[4], `每級至少 50 個、入門比熟練多（給初學者）（${lv.join('/')}）`);
+const nc = id => P.filter(r => r[1] === id).length;
+ok(window.CATS.length === 10 && window.CATS.every(c => nc(c.id) === 50), '十種情境，每種 50 個');
+const keys = P.map(r => r[3].replace(/[\s.,!~]/g, ''));
+ok(new Set(keys).size === P.length, '片語沒有重複（「괜찮아요.」和「괜찮아요?」意思不同，算兩個）');
+// 學習紀錄用片語編號記錄：V1.0.0 的 500 個編號和片語都不能改（tests/fixtures/ids_v1.json）
+const fx = JSON.parse(fs.readFileSync(path.join(dir, 'tests', 'fixtures', 'ids_v1.json'), 'utf8'));
+const byId = Object.fromEntries(P.map(r => [r[0], r[3]]));
+ok(Object.keys(fx).length === 500 && Object.entries(fx).every(([id, p]) => byId[id] === p), 'V1.0.0 的 500 個片語編號不變');
+ok(P.every((r, i) => r[0] === i + 1 && [3, 4, 5, 6, 7, 8].every(k => typeof r[k] === 'string' && r[k].trim())), '編號連續、欄位完整');
+ok(P.every(r => /[.!?]$/.test(r[6])), '例句都有句尾標點');
+ok(P.every(r => /[가-힣]/.test(r[3]) && !/[0-9A-Za-z]/.test(r[3] + r[6])), '片語和例句都用韓文字寫（沒有阿拉伯數字和英文字母，朗讀和評分才準）');
+ok(P.every(r => /^[\x20-\x7e]+$/.test(r[4]) && /^[\x20-\x7e]+$/.test(r[7]) && r[4] === r[4].toLowerCase()), '羅馬拼音只用英文小寫字母和標點');
+const R = Object.fromEntries(P.map(r => [r[3], r[4]]));
+const spot = { '감사합니다.': 'gamsahamnida.', '괜찮아요.': 'gwaenchanayo.', '맛있어요!': 'masisseoyo!', '축하해요!': 'chukahaeyo!', '목말라요.': 'mongmallayo.', '지하철역이 어디예요?': 'jihacheollyeogi eodiyeyo?', '정말요?': 'jeongmallyo?', '같이 가요.': 'gachi gayo.' };
+ok(Object.entries(spot).every(([k, v]) => R[k] === v), '羅馬拼音照唸法（連音、鼻音化、送氣化、ㄴ 添加）：' + Object.entries(spot).filter(([k, v]) => R[k] !== v).map(([k]) => k + '=' + R[k]).join(' '));
+ok(P.every(r => 'FPCN'.includes(r[9])), '每個片語都有語氣標籤（正式／禮貌／半語／通用）');
+const auto = p => { const c = p.replace(/[.!?~]+$/, ''); return /(니다|니까)$/.test(c) ? 'F' : /(요|죠)$/.test(c) ? 'P' : null };
+ok(P.every(r => !auto(r[3]) || auto(r[3]) === r[9]), '語氣標籤和句尾一致（-ㅂ니다＝正式、-요＝禮貌）');
+ok(P.filter(r => r[9] === 'C').every(r => !auto(r[3])) && P.filter(r => r[9] === 'P').length >= 400, `初學以禮貌的 -요 為主（禮貌 ${P.filter(r => r[9] === 'P').length}、正式 ${P.filter(r => r[9] === 'F').length}、半語 ${P.filter(r => r[9] === 'C').length}）`);
+const cz = P.filter(r => r[6].includes(r[3].replace(/[.!?~]+$/, ''))).length;
+ok(cz >= 480, `例句裡找得到片語、可以出填空題（${cz}）`);
+const SIMP = /[着妳裏们这说时对么为会没还过吗发现样点买卖车东书给让话请谢问题钱饭机场电网络号码门间听见觉学习欢乐写读认识办应该边进远运动开关头脸体]/;
+ok(!P.some(r => SIMP.test(r[5] + r[8] + r[10])), '中文用台灣常用字（沒有簡體字）');
+const HG = window.HANGUL, g = k => HG.filter(h => h[0] === k).length;
+ok(HG.length === 47 && g('v') === 10 && g('cv') === 11 && g('c') === 14 && g('dc') === 5 && g('b') === 7, `字母頁：母音 10＋11、子音 14＋5、收尾音 7 個音（${HG.length}）`);
+ok(HG.every(h => h[1] && h[2] && h[4] && h[6] && /^[a-z]+$/.test(h[7]) && h[8]), '字母頁：每個字母都有拼音、朗讀用的字、例字、例字拼音和中文');
+ok(window.SOUNDS.length >= 10 && window.SOUNDS.every(s => s[2] && s[3] && s[4]), `字母頁：常見的音變 ${window.SOUNDS.length} 個例子`);
+process.exit(fail ? 1 : 0);
