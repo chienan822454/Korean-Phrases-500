@@ -93,3 +93,16 @@ input[type=search]{width:100%}
 .snd{padding:3px 0;border-bottom:1px dashed var(--line)}.snd .ib{min-height:30px}
 .tn{margin:6px 0}
 .hqo{display:grid;grid-template-columns:1fr 1fr;gap:8px}.hqo .opt{margin:0;font-size:1.35rem}
+/* 🎭 日常對話 */
+.dl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;width:100%;text-align:left;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 12px;margin:0 0 8px;font-size:.95rem;cursor:pointer;min-height:44px}
+.dl .dlst{margin-left:auto;font-size:.8rem;color:var(--mut)}
+.lines{display:flex;flex-direction:column;gap:8px;margin:0 0 12px}
+.bub{max-width:88%;border:1px solid var(--line);border-radius:14px;padding:8px 10px;background:var(--card)}
+.bub.br{align-self:flex-end;background:var(--pri2)}
+.bub.cur{outline:3px solid var(--pri);outline-offset:1px}
+.bub .who{color:var(--mut);font-weight:700}
+.bub .kt{font-size:1.08rem}.bub .kt .ib{min-height:30px;min-width:30px;padding:0 4px}.bub .zh{font-size:.85rem;color:var(--mut);margin-top:2px}
+.badge{display:inline-block;border-radius:8px;padding:0 6px;font-size:.75rem;background:var(--line);color:var(--ink)}
+.badge.good{background:#d9f3e3;color:#0d3b20}
+.turn{position:sticky;bottom:0;z-index:2;background:var(--card);border:2px solid var(--pri);border-radius:14px;padding:10px 12px;margin:0 0 12px;box-shadow:0 -4px 12px rgba(0,0,0,.08)}
+.turn .prompt{font-size:1.15rem;font-weight:600;margin:4px 0}

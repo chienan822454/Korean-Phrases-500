@@ -1,4 +1,4 @@
-// 資料檢查：500 個片語、五級、十種情境各 50 個、沒有重複、編號不變、欄位完整、羅馬拼音、語氣標籤、例句填空、中文用台灣常用字、字母頁資料
+// 資料檢查：500 個片語、五級、十種情境各 50 個、沒有重複、編號不變、欄位完整、羅馬拼音、語氣標籤、例句填空、中文用台灣常用字、字母頁資料、20 段日常對話
 const fs = require('fs'), vm = require('vm'), path = require('path');
 const dir = process.argv[2] || '..';
 const window = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, 'data.js'), 'utf8'), { window });
@@ -35,4 +35,15 @@ const HG = window.HANGUL, g = k => HG.filter(h => h[0] === k).length;
 ok(HG.length === 47 && g('v') === 10 && g('cv') === 11 && g('c') === 14 && g('dc') === 5 && g('b') === 7, `字母頁：母音 10＋11、子音 14＋5、收尾音 7 個音（${HG.length}）`);
 ok(HG.every(h => h[1] && h[2] && h[4] && h[6] && /^[a-z]+$/.test(h[7]) && h[8]), '字母頁：每個字母都有拼音、朗讀用的字、例字、例字拼音和中文');
 ok(window.SOUNDS.length >= 10 && window.SOUNDS.every(s => s[2] && s[3] && s[4]), `字母頁：常見的音變 ${window.SOUNDS.length} 個例子`);
+// 🎭 日常對話 20 段（每種情境 2 段、兩個角色輪流、用到 App 的片語、V1.1.0 的對話編號不變）
+const DL = window.DIALOGS;
+ok(DL.length === 20 && window.CATS.every(c => DL.filter(d => d.c === c.id).length === 2), `日常對話 20 段：每種情境 2 段（${DL.length}）`);
+ok(new Set(DL.map(d => d.id)).size === DL.length && DL.every(d => /^[a-z]+-\d+$/.test(d.id)), '對話編號沒有重複');
+const dfx = JSON.parse(fs.readFileSync(path.join(dir, 'tests', 'fixtures', 'dialogs_v1.json'), 'utf8'));
+ok(Object.keys(dfx).length === 20 && Object.entries(dfx).every(([id, t]) => DL.some(d => d.id === id && d.t === t)), 'V1.1.0 的 20 段對話編號不變（練習紀錄用編號記錄）');
+ok(DL.every(d => d.l.length >= 6 && d.l.length <= 10 && d.l.every((x, i) => (x[0] === 0 || x[0] === 1) && (i === 0 || x[0] !== d.l[i - 1][0]))), '每段 6–10 句，兩個角色輪流說');
+ok(DL.every(d => d.t && d.lv >= 1 && d.lv <= 5 && d.r.length === 2 && d.r.every(Boolean) && d.k.length === 2 && d.k.every(n => n === '' || /^[가-힣]+$/.test(n))), '每段都有標題、級別、兩個角色（韓文名字評分時不算分）');
+ok(DL.every(d => d.l.every(x => /[가-힣]/.test(x[1]) && !/[0-9A-Za-z]/.test(x[1]) && /[.!?]$/.test(x[1]) && /^[\x20-\x7e]+$/.test(x[2]) && x[2] === x[2].toLowerCase() && x[3].trim())), '每句都有韓文（只用韓文字、有句尾標點）、羅馬拼音和中文');
+ok(DL.every(d => d.ph.length >= 3 && d.ph.every(id => P.some(r => r[0] === id && d.l.some(x => x[1].includes(r[3].replace(/[.!?~]+$/, '')))))), `每段至少用到 3 個 App 裡的片語（${DL.map(d => d.ph.length).join('/')}）`);
+ok(!DL.some(d => SIMP.test(d.t + d.l.map(x => x[3]).join(''))), '對話中文用台灣常用字');
 process.exit(fail ? 1 : 0);

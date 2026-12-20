@@ -1,5 +1,5 @@
 // 介面測試（Playwright／Chromium）：node tests/ui_test.js 網站網址
-// 手機尺寸、今日、學習卡片、片語清單、測驗、🎤 口說練習與韓文評分、🔤 字母頁、聽力播放、設定、備份、離線、iPhone 提示、沒有韓文語音的提醒、
+// 手機尺寸、今日、學習卡片、片語清單、測驗、🎤 口說練習與韓文評分、🔤 字母頁、🎭 日常對話、聽力播放、設定、備份、離線、iPhone 提示、沒有韓文語音的提醒、
 // 和同一個網站上的英文版互不影響（學習紀錄名稱不同）
 const { chromium } = require('playwright');
 const URL0 = process.argv[2] || 'http://localhost:8080/';
@@ -173,6 +173,52 @@ const EN_KEY = 'phrases500v1', EN_REC = '{"v":1,"s":{"1":{"st":3,"due":"2099-01-
   ok((await p.locator('#study').innerText()).includes('字母小測驗：') && await p.evaluate(() => store.hq.length === 1 && store.hq[0].n === 10), `字母小測驗 10 題完成、有記錄（題型：${[...hqt].join('、')}）`);
   ok(await p.evaluate(() => { for (let k = 0; k < 30; k++) { const it = hqItems(); if (it.length !== 10 || it.some(q => !q.opts.includes(q.a) || new Set(q.opts).size !== q.opts.length)) return false } return true }), '字母小測驗：每題的答案都在選項裡、選項不重複');
   await p.click('#hqEnd');
+  // 🎭 日常對話：聽整段、角色練習（看韓文念／看提示說）、說錯不會跳、名字不算分、成績、下一段
+  await p.click('.tabs button[data-pg="dlg"]');
+  const ND = await p.evaluate(() => window.DIALOGS.length);
+  ok(ND === 20 && await p.locator('#pg-dlg .dl').count() === ND, `對話頁：${ND} 段對話`);
+  await p.locator('#pg-dlg .dl[data-id="greet-1"]').click();
+  ok(await p.locator('#study .bub').count() === 8 && await p.locator('#study .bub .rom').count() === 8 && await p.locator('#study .bub .zh').count() === 8 && await p.locator('#study .chip[data-ph]').count() >= 3, '對話：每句都有韓文、拼音、中文，下面列出用到的片語');
+  await p.evaluate(() => { window.__spoken = []; window.__langs = [] });
+  await p.click('#dListen');
+  await p.waitForSelector('#dListen', { timeout: 15000 });
+  ok(await p.evaluate(() => window.__spoken.length === 8 && window.__langs.every(l => l === 'ko-KR')), '對話：🎧 聽整段，用韓文念完 8 句');
+  await p.selectOption('#dDiff', 'hint');
+  await p.click('#dRole0');
+  ok(/[ㄱ-ㅎ]/.test(await p.locator('.turn .prompt').innerText()), '角色練習：「看提示說」顯示子音提示');
+  await p.click('#dStop');
+  await p.selectOption('#dDiff', 'ko');
+  await p.click('#dRole0');
+  ok((await p.locator('.turn .prompt').innerText()).includes('안녕하세요'), '角色練習：輪到你時，要說的句子顯示在下方');
+  let wrongStays = null;
+  for (let k = 0; k < 20 && await p.locator('#dEnd').count() === 0; k++) {
+    await p.waitForSelector('#dMic, #dEnd', { timeout: 15000 });
+    if (await p.locator('#dEnd').count()) break;
+    const i = await p.evaluate(() => D.i);
+    if (wrongStays === null) {
+      // 說錯：留在這一句（不自動跳），可以再說一次
+      await p.evaluate(() => { window.__say = '바나나 사과' });
+      await p.click('#dMic');
+      await p.waitForFunction(() => document.querySelector('#dSay') && document.querySelector('#dSay').textContent.includes('分'));
+      await p.waitForTimeout(1600);
+      wrongStays = await p.evaluate(i0 => D.i === i0 && D.mode === 'role', i);
+    }
+    // 說對（名字被聽成別的字也不扣分）：1.2 秒後自動換下一句
+    await p.evaluate(() => { window.__say = D.d.l[D.i][1].replace(/이팅/g, '이틴') });
+    await p.click('#dMic');
+    await p.waitForFunction(i0 => !D || D.i !== i0 || D.mode === 'done', i, { timeout: 8000 });
+  }
+  ok(wrongStays === true, '角色練習：說錯不會自動跳下一句');
+  ok((await p.locator('#dEnd').innerText()).includes('平均 100 分'), '角色練習：每句都說對（名字不算分），平均 100 分');
+  ok(await p.evaluate(() => store.dlg['greet-1'].best === 100 && store.dlg['greet-1'].n === 1), '對話成績有記錄');
+  ok(await p.locator('#dNextDlg').count() === 1, '練好後可以直接「▶ 下一段」');
+  await p.click('#dBack');
+  ok((await p.locator('#pg-dlg .dl[data-id="greet-1"]').innerText()).includes('最佳 100 分'), '對話列表顯示最佳分數');
+  await p.click('.tabs button[data-pg="today"]');
+  ok((await p.locator('#pg-today').innerText()).includes(`已經練好 1 / ${ND}`) && await p.locator('#goDlg').count() === 1, '今日頁：對話練習進度和推薦的下一段');
+  await p.click('#goDlg');
+  ok(await p.evaluate(() => !!D && D.d.id !== 'greet-1' && D.d.lv === 1), '今日頁推薦的對話（目前級別、還沒練好的）可以直接開始');
+  await p.click('#dX');
   // 🎧 聽力播放：韓文 → 中文 → 例句
   await p.click('.tabs button[data-pg="today"]');
   await p.evaluate(() => { window.__spoken = []; window.__langs = [] });
@@ -207,8 +253,11 @@ const EN_KEY = 'phrases500v1', EN_REC = '{"v":1,"s":{"1":{"st":3,"due":"2099-01-
   ok(await p.locator('#lvPick .chip').count() === 5, '離線也能開啟');
   await p.click('.tabs button[data-pg="hangul"]');
   ok(await p.locator('#pg-hangul .hg').count() === 47, '離線也能看字母頁');
+  await p.click('.tabs button[data-pg="dlg"]');
+  ok(await p.locator('#pg-dlg .dl').count() === 20, '離線也能看對話頁');
   await ctx.setOffline(false);
   ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), '手機畫面沒有橫向捲動');
+  ok(await p.evaluate(() => { const t = document.querySelector('.tabs'); return t.children.length === 6 && t.scrollWidth <= t.clientWidth + 1 && [...t.children].every(b => b.getBoundingClientRect().width >= 56) }), '底部 6 個頁籤都放得下（今日、片語、對話、字母、測驗、進度）');
   // 清除紀錄只清韓文版的，英文版的學習紀錄還在
   p.once('dialog', d => d.accept());
   await p.click('.tabs button[data-pg="stats"]'); await p.click('#bReset');
@@ -235,7 +284,7 @@ const EN_KEY = 'phrases500v1', EN_REC = '{"v":1,"s":{"1":{"st":3,"due":"2099-01-
   await p2.goto(URL0);
   await p2.evaluate(() => localStorage.setItem('kophrases500v1', JSON.stringify({ v: 1, s: { 1: { st: 3, due: '2099-01-01', n: 3, ok: 3, ng: 0 }, 2: { st: 6, due: '2099-01-01', n: 6, ok: 6, ng: 0 } }, fav: [3], days: {}, quiz: [], lastVer: '0.9.0', set: { lv: 1, newN: 10 } })));
   await p2.reload();
-  ok((await p2.locator('#pg-today').innerText()).includes(`2 / ${NP}`) && await p2.evaluate(() => store.set.rom === true && Array.isArray(store.hq)), '舊紀錄照常顯示，缺少的設定自動補預設值');
+  ok((await p2.locator('#pg-today').innerText()).includes(`2 / ${NP}`) && await p2.evaluate(() => store.set.rom === true && Array.isArray(store.hq) && typeof store.dlg === 'object' && store.set.dlgDiff === 'ko' && store.set.dlgAuto === true), '舊紀錄照常顯示，缺少的設定自動補預設值');
   await p2.waitForSelector('#toast.on', { timeout: 5000 }).catch(() => {});
   ok((await p2.locator('#toast').innerText()).includes('已更新到 V'), '更新後第一次開啟：顯示這版的新功能');
   await p2.close();

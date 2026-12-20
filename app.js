@@ -4,8 +4,8 @@
          6 片語清單 7 測驗 8 字母（字母表、拼字、字母小測驗、音變、說話的禮貌程度） 9 聽力自動播放 10 進度與設定 11 啟動與更新 */
 'use strict';
 /* ---------- 1 版本與工具 ---------- */
-const APP_VERSION='1.0.1';
-const WHATSNEW='依校對表修正 56 個片語：中文、例句和小提醒更準確，羅馬拼音照標準發音（그럼요、몇 월）';
+const APP_VERSION='1.1.0';
+const WHATSNEW='🎭 日常對話 20 段：先聽整段，再選一個角色，用 🎤 說出你的台詞';
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -18,6 +18,8 @@ const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 /* 資料：PH 每筆 [id, 情境, 級別, 韓文, 羅馬拼音, 中文, 例句, 例句拼音, 例句中文, 語氣, 小提醒] */
 const P=window.PH.map(r=>({id:r[0],c:r[1],lv:r[2],p:r[3],r:r[4],zh:r[5],ex:r[6],exr:r[7],exz:r[8],t:r[9],n:r[10]}));
 const BYID=Object.fromEntries(P.map(x=>[x.id,x]));
+/* 日常對話：{id, c 情境, lv 級別, t 標題, r 角色名字, k 角色的韓文名字, l 台詞 [[0＝A／1＝B, 韓文, 拼音, 中文]], ph 用到的片語} */
+const DLG=window.DIALOGS||[],DBYID=Object.fromEntries(DLG.map(d=>[d.id,d]));
 const LV=window.LEVELS,CAT=Object.fromEntries(window.CATS.map(c=>[c.id,c])),TONE=window.TONES;
 const lvTag=n=>`<span class="lv lv${n}">${LV[n-1].zh}</span>`;
 /* 語氣標籤：正式（-ㅂ니다）、禮貌（-요）、半語、通用 */
@@ -34,7 +36,7 @@ const KEY='kophrases500v1';
 const IV=[0,1,2,4,7,15,30,60,120];  /* 級數 0–8 的複習間隔（天） */
 const KNOWN_STAGE=5;                /* 級數 5 以上＝已會 */
 let store=load();
-function blank(){return{v:1,s:{},fav:[],days:{},quiz:[],hq:[],lastVer:'',lastBackup:'',set:{lv:1,newN:10,rate:0.9,fs:17,theme:'auto',speakReview:true,rom:true,lsZh:true,lsEx:true,lsRep:1,lsGap:false}}}
+function blank(){return{v:1,s:{},fav:[],days:{},quiz:[],hq:[],dlg:{},lastVer:'',lastBackup:'',set:{lv:1,newN:10,rate:0.9,fs:17,theme:'auto',speakReview:true,rom:true,dlgDiff:'ko',dlgAuto:true,lsZh:true,lsEx:true,lsRep:1,lsGap:false}}}
 function load(){try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&o.v===1){const b=blank();o.set=Object.assign(b.set,o.set||{});return Object.assign(b,o)}}catch(e){}return blank()}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){toast('⚠️ 無法儲存學習紀錄')}}
 const rec=id=>store.s[id];
@@ -54,11 +56,13 @@ function weakList(n){return P.filter(x=>{const r=rec(x.id);return r&&r.ng>0}).so
 function addPractice(n){store.days[today()]=(store.days[today()]||0)+n;save()}
 function streak(){let n=0,d=today();if(!store.days[d])d=addDays(d,-1);while(store.days[d]){n++;d=addDays(d,-1)}return n}
 /* ---------- 3 發音、語音辨識與評分 ---------- */
-let voice=null,zhVoice=null,voicesLoaded=false;
+let voice=null,voice2=null,zhVoice=null,voicesLoaded=false;
 function pickVoice(){
   const v=speechSynthesis.getVoices(),k=v.filter(x=>/^ko([-_]|$)/i.test(x.lang));
   if(v.length)voicesLoaded=true;
   voice=k.find(x=>/natural|google|yuna|sunhi|heami|online/i.test(x.name))||k[0]||null;
+  /* 對話的第二個角色：手機有第二個韓文聲音就用它（男聲優先） */
+  voice2=k.find(x=>x!==voice&&/injoon|hyunsu|minsu|male|남/i.test(x.name))||k.find(x=>x!==voice)||null;
   zhVoice=v.find(x=>/^zh[-_]TW/i.test(x.lang))||v.find(x=>/^(zh[-_]HK|yue)/i.test(x.lang))||v.find(x=>/^(zh|cmn)/i.test(x.lang))||null;
 }
 if('speechSynthesis' in window){pickVoice();speechSynthesis.onvoiceschanged=()=>{pickVoice();if(cur==='today'||cur==='stats')render()}}
@@ -75,7 +79,7 @@ function speakP(text,o={}){return new Promise(res=>{
   if(!('speechSynthesis' in window)){res();return}
   const zh=o.lang==='zh',txt=String(text).replace(/…/g,'');
   const u=new SpeechSynthesisUtterance(txt);u.lang=zh?'zh-TW':'ko-KR';
-  const vv=zh?zhVoice:voice;if(vv)u.voice=vv;
+  const vv=zh?zhVoice:(o.voice||voice);if(vv)u.voice=vv;if(o.pitch)u.pitch=o.pitch;
   u.rate=o.rate||(zh?1:store.set.rate);
   let done=false;const fin=()=>{if(!done){done=true;clearTimeout(t);res()}};
   const t=setTimeout(fin,1500+txt.length*(zh?280:230)/u.rate);
@@ -195,6 +199,7 @@ function renderToday(){
    <p class="muted">下一個目標：學完 ${next[0]} 個（${next[1]}）→ ${next[2]}。</p>
    ${LV.map(l=>{const s=lvStats(l.n);return`<div class="lvrow">${lvTag(l.n)}<div class="bar"><i style="width:${s.learn/s.all*100}%"></i></div><span class="muted">${s.learn}/${s.all}</span></div>`}).join('')}
   </div>
+  ${dlgCard()}
   ${tot.learn?lvCard:''}
   ${tot.learn>=30&&(!store.lastBackup||daysSince(store.lastBackup)>=14)?`<div class="card warnbox"><h2>💾 記得備份</h2><p class="muted">學習紀錄只存在這支手機的瀏覽器。上次匯出備份：${store.lastBackup?daysSince(store.lastBackup)+' 天前':'還沒匯出過'}。換手機或清除瀏覽器資料前，一定要先匯出。</p><button class="btn" id="goBackup">去備份 ▶</button></div>`:''}
   <div class="card"><h2>🔥 連續學習 ${streak()} 天</h2><p class="muted">每天 ${store.set.newN} 個新片語，約 ${Math.ceil(P.length/store.set.newN)} 天學完 ${P.length} 個；複習會依記憶情況自動排程（最長 120 天）。</p></div>`;
@@ -203,6 +208,7 @@ function renderToday(){
   $('#goSpeak').onclick=()=>startStudy(speakIds(20),[],{speak:true});
   $('#goListen').onclick=()=>startListen(todayListenIds(),'今天的片語');
   const gh=$('#goHangul');if(gh)gh.onclick=()=>go('hangul');
+  const gd=$('#goDlg');if(gd)gd.onclick=()=>openDlg(gd.dataset.id);
   const gb=$('#goBackup');if(gb)gb.onclick=()=>{go('stats');const c=$('#bkCard');if(c)c.scrollIntoView({block:'start'})};
 }
 /* 口說練習：先練到期的，再練最不熟的（級數低、答錯多） */
@@ -489,6 +495,101 @@ function drawHQ(){
     $('#hqN').onclick=()=>{HQ.i++;HQ.done=0;drawHQ()};
   });
 }
+/* ---------- 8b 🎭 日常對話 ----------
+   🎧 聽整段：兩個角色輪流念（手機有兩個韓文聲音就各用一個；只有一個時，B 的音調高一點）。
+   🎭 角色練習：選一個角色，對方的台詞 App 念，輪到你時按 🎤 說出來（看韓文念／看提示說／只看中文說）。
+   角色的名字（d.k）不算分。store.dlg[對話編號]={best 最佳平均分數, last 最後練習日, n 次數} */
+let D=null;
+const DIFF={ko:'看韓文念',hint:'看提示說',zh:'只看中文說'};
+const lineVoice=who=>who===0?{voice}:{voice:voice2||voice,pitch:voice2?1:1.25};
+const dlgOk=d=>(store.dlg[d.id]||{}).best>=80;
+/* 推薦的對話：還沒練好（平均 80 分以上）的，先挑目前級別以內、級別低的 */
+function nextDlg(){return DLG.filter(d=>!dlgOk(d)).sort((a,b)=>((a.lv>store.set.lv)-(b.lv>store.set.lv))||a.lv-b.lv)[0]||null}
+function dlgCard(){
+  if(!DLG.length)return'';
+  const done=DLG.filter(dlgOk).length,d=nextDlg();
+  return`<div class="card"><h2>🎭 對話練習</h2><p class="muted">已經練好 ${done} / ${DLG.length} 段（平均 80 分以上）。</p>${d?`<button class="dl" id="goDlg" data-id="${d.id}">${lvTag(d.lv)} ${CAT[d.c].icon} <b>${esc(d.t)}</b><span class="dlst">去練習 ▶</span></button>`:'<p>🎉 全部的對話都練到 80 分以上了！</p>'}</div>`;
+}
+function renderDlg(){
+  const best=id=>(store.dlg[id]||{}).best,done=DLG.filter(dlgOk).length;
+  $('#pg-dlg').innerHTML=`<div class="card"><h2>🎭 日常對話</h2><p class="muted">${DLG.length} 段短對話，用的都是 App 裡的片語。先「🎧 聽整段」，再選一個角色練習：對方的台詞 App 會念，輪到你時按 🎤 說出來。平均 80 分以上算練好（已練好 ${done} / ${DLG.length}）。</p></div>`+
+   window.CATS.map(c=>{const ds=DLG.filter(d=>d.c===c.id);return ds.length?`<div class="card"><h2>${c.icon} ${c.zh}</h2>${ds.map(d=>{const b=best(d.id);return`<button class="dl" data-id="${d.id}">${lvTag(d.lv)} <b>${esc(d.t)}</b><span class="dlst">${b==null?'未練習':(b>=80?'✅ ':'')+'最佳 '+b+' 分'}</span></button>`}).join('')}</div>`:''}).join('');
+  $$('#pg-dlg .dl').forEach(b=>b.onclick=()=>openDlg(b.dataset.id));
+}
+function openDlg(id){const d=DBYID[id];if(!d)return;openOverlay();D={d,mode:'view',me:0,i:-1,sc:[],tok:0,zh:true,res:null};drawDlg()}
+function drawDlg(){
+  const d=D.d,el=$('#study'),role=D.mode==='role',diff=store.set.dlgDiff in DIFF?store.set.dlgDiff:'ko';
+  const lines=d.l.map(([who,kt,rt,zt],i)=>{
+    const mine=role&&who===D.me,cur=i===D.i,pending=role&&i>=D.i,hidden=role&&who!==D.me&&i>D.i;  /* 對方還沒說的台詞先不顯示 */
+    const btn=!role||!pending?` <button class="ib" data-a="line" data-i="${i}" aria-label="念這句">🔊</button>`:'';
+    let txt=ko(kt)+btn+romLine(rt,'sm');
+    if(hidden)txt='…';
+    else if(mine&&pending)txt=diff==='ko'?ko(kt)+romLine(rt,'sm'):diff==='hint'?ko(choHint(kt)):'<span class="muted">（用韓文說出來）</span>';
+    const sc=role&&D.sc[i]!=null?`<span class="badge ${D.sc[i]>=80?'good':''}">${D.sc[i]} 分</span>`:'';
+    const showZh=!hidden&&(D.zh||(mine&&pending&&diff==='zh'));
+    return`<div class="bub ${who?'br':'bl'} ${cur?'cur':''}" data-i="${i}"><small class="who">${esc(d.r[who])}${mine?'（你）':''}</small> ${sc}<div class="kt">${txt}</div>${showZh?`<div class="zh">${esc(zt)}</div>`:''}</div>`}).join('');
+  let panel='';
+  if(role&&D.i>=0&&D.i<d.l.length&&d.l[D.i][0]===D.me){
+    const [,pk,pr,pz]=d.l[D.i];
+    const prompt=diff==='ko'?ko(pk)+romLine(pr,'sm'):diff==='hint'?ko(choHint(pk)):esc(pz);
+    panel=`<div class="turn"><b>輪到你（${esc(d.r[D.me])}）</b> <span class="muted">${DIFF[diff]}</span>
+      <div class="prompt">${D.res?'':prompt}</div>
+      <div class="say" id="dSay">${D.res?scoreLine(D.res):''}</div>
+      <div class="row center">${SR?`<button class="btn pri" id="dMic">🎤 ${D.res?'再說一次':'說出來'}</button>`:''}<button class="btn" id="dNext">${D.res||!SR?'下一句 ▶':'跳過'}</button></div>
+      ${SR?'':'<p class="muted">這個瀏覽器不支援語音辨識：自己念出來，再按「下一句」。</p>'}</div>`;
+  }
+  const end=D.mode==='done'?(()=>{const v=D.sc.filter(x=>x!=null),avg=v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):null,nd=avg!=null&&avg>=80?nextDlg():null;
+    return`<div class="card center" id="dEnd"><h2>${avg==null?'練完了！':`🎉 完成！平均 ${avg} 分`}</h2><p class="muted">${avg==null?'':avg>=80?'說得很好！可以換角色再練一次。':'再練一次，或先「🎧 聽整段」跟著念。'}</p>${nd&&nd.id!==d.id?`<p><button class="btn pri big" id="dNextDlg" data-id="${nd.id}">▶ 下一段：${esc(nd.t)}</button></p>`:''}<div class="row center"><button class="btn ${avg!=null&&avg>=80?'':'pri'}" id="dAgain">🔁 再練一次</button><button class="btn" id="dSwap">🔄 換角色</button><button class="btn" id="dBack">回列表</button></div></div>`})():'';
+  el.innerHTML=`<div class="in">
+   <div class="qhead"><button class="btn sm" id="dX">✕ 返回</button><span class="muted">${lvTag(d.lv)} ${CAT[d.c].icon} ${esc(CAT[d.c].zh)}</span></div>
+   <div class="card"><h2>🎭 ${esc(d.t)}</h2>
+    <div class="row">${D.mode==='listen'||role?`<button class="btn" id="dStop">⏹ 停止</button>`:`<button class="btn" id="dListen">🎧 聽整段</button><button class="btn pri" id="dRole0">🎭 我演 ${esc(d.r[0])}</button><button class="btn pri" id="dRole1">🎭 我演 ${esc(d.r[1])}</button>`}</div>
+    <div class="row" style="margin-top:8px"><label>輪到我時 <select id="dDiff">${Object.entries(DIFF).map(([k,v])=>`<option value="${k}" ${diff===k?'selected':''}>${v}</option>`).join('')}</select></label><label><input type="checkbox" id="dZh" ${D.zh?'checked':''}> 顯示中文</label><label><input type="checkbox" id="dAuto" ${store.set.dlgAuto?'checked':''}> 說對自動下一句</label></div></div>
+   ${end}
+   ${IOS&&D.mode==='view'?`<p class="muted small">${IOS_MUTE}</p>`:''}
+   <div class="lines">${lines}</div>
+   ${panel}
+   ${d.ph.length?`<div class="card"><h2>本段用到的片語</h2><div class="chips">${d.ph.map(id=>`<button class="chip" data-ph="${id}" lang="ko">${esc(BYID[id].p)}</button>`).join('')}</div><p class="muted small">點一下念出來。</p></div>`:''}
+  </div>`;
+  $('#dX').onclick=()=>{D=null;closeOverlay()};
+  const on=(id,f)=>{const b=$('#'+id);if(b)b.onclick=f};
+  on('dListen',playDlg);on('dRole0',()=>startRole(0));on('dRole1',()=>startRole(1));
+  on('dStop',()=>{D.tok++;stopSpeak();stopRec();D.mode='view';D.i=-1;D.res=null;drawDlg()});
+  on('dMic',dlgMic);on('dNext',dlgNext);
+  on('dAgain',()=>startRole(D.me));on('dNextDlg',()=>openDlg($('#dNextDlg').dataset.id));on('dSwap',()=>startRole(1-D.me));on('dBack',()=>{D=null;closeOverlay();go('dlg')});
+  $('#dDiff').onchange=e=>{store.set.dlgDiff=e.target.value;save();drawDlg()};
+  $('#dZh').onchange=e=>{D.zh=e.target.checked;drawDlg()};
+  $('#dAuto').onchange=e=>{store.set.dlgAuto=e.target.checked;save()};
+  $$('#study [data-a="line"]').forEach(b=>b.onclick=()=>{const [who,kt]=d.l[+b.dataset.i];stopSpeak();speakP(kt,lineVoice(who))});
+  $$('#study [data-ph]').forEach(b=>b.onclick=()=>{const x=BYID[+b.dataset.ph];speak(x.p);toast(`${x.p}：${x.zh}`,3000)});
+  const c=$('#study .bub.cur');if(c&&c.scrollIntoView)c.scrollIntoView({block:'center',behavior:'smooth'});
+}
+async function playDlg(){
+  const tok=++D.tok;D.mode='listen';
+  for(let i=0;i<D.d.l.length;i++){if(!D||tok!==D.tok)return;D.i=i;drawDlg();const [who,kt]=D.d.l[i];await speakP(kt,lineVoice(who));await sleep(350)}
+  if(D&&tok===D.tok){D.mode='view';D.i=-1;drawDlg();addPractice(1)}
+}
+function startRole(me){D.tok++;stopSpeak();stopRec();Object.assign(D,{mode:'role',me,i:0,sc:[],res:null});roleStep()}
+/* 對方的台詞自動念，念完換下一句；輪到你時停下來等 🎤 */
+async function roleStep(){
+  const tok=D.tok;
+  while(D&&tok===D.tok&&D.i<D.d.l.length&&D.d.l[D.i][0]!==D.me){drawDlg();const [who,kt]=D.d.l[D.i];await speakP(kt,lineVoice(who));if(!D||tok!==D.tok)return;await sleep(300);D.i++}
+  if(!D||tok!==D.tok)return;
+  if(D.i>=D.d.l.length)return finishRole();
+  D.res=null;drawDlg();
+}
+function dlgMic(){
+  const kt=D.d.l[D.i][1],i=D.i,tok=D.tok,box=$('#dSay');box.textContent='🎤 請說…';
+  recognize().then(alts=>{if(!D||tok!==D.tok||D.i!==i)return;D.res=scoreSpeech(kt,alts,D.d.k.filter(Boolean));D.sc[i]=D.res.score;drawDlg();
+    /* 80 分以上：1.2 秒後自動換下一句（像真的對話一樣接下去） */
+    if(D.res.score>=80&&store.set.dlgAuto)setTimeout(()=>{if(D&&tok===D.tok&&D.i===i&&D.res)dlgNext()},1200)}).catch(e=>{if(D&&D.i===i&&$('#dSay'))$('#dSay').textContent=recErr(e)});
+}
+function dlgNext(){stopRec();D.res=null;D.i++;roleStep()}
+function finishRole(){
+  const v=D.sc.filter(x=>x!=null),id=D.d.id;D.mode='done';D.i=-1;
+  if(v.length){const avg=Math.round(v.reduce((a,b)=>a+b,0)/v.length),r=store.dlg[id]||{best:0,n:0};store.dlg[id]={best:Math.max(r.best||0,avg),last:today(),n:(r.n||0)+1}}
+  addPractice(Math.max(1,v.length));drawDlg();
+}
 /* ---------- 9 聽力自動播放 ----------
    每個片語：韓文 → 中文（手機有中文語音時）→ 例句，可以設定念 1 或 2 次。播放時讓螢幕保持開著（支援的手機會自動做）。 */
 let L=null,wakeLock=null;
@@ -544,6 +645,7 @@ function renderStats(){
    <div class="card"><h2>各級別（學過／已會）</h2>${LV.map(l=>{const s=lvStats(l.n);return`<div class="lvrow">${lvTag(l.n)}<div class="bar"><i style="width:${s.known/s.all*100}%"></i></div><span class="muted">${s.learn}／${s.known}／${s.all}</span></div>`}).join('')}
    <p class="muted">已會＝連續答對、複習間隔到 15 天以上。</p></div>
    <div class="card"><h2>各情境</h2>${window.CATS.map(c=>{const a=P.filter(x=>x.c===c.id),n=a.filter(x=>rec(x.id)).length;return`<div class="lvrow"><span>${c.icon} ${c.zh}</span><div class="bar"><i style="width:${n/a.length*100}%"></i></div><span class="muted">${n}/${a.length}</span></div>`}).join('')}</div>
+   <div class="card"><h2>🎭 對話練習</h2>${(()=>{const ds=DLG.filter(d=>store.dlg[d.id]),good=ds.filter(d=>store.dlg[d.id].best>=80).length;return`<div class="kpis"><div><b>${ds.length}</b><span>練過</span></div><div><b>${good}</b><span>80 分以上</span></div><div><b>${DLG.length}</b><span>全部</span></div></div>`})()}</div>
    <div class="card"><h2>🔁 常忘的片語</h2>${(()=>{const w=weakList(10);return w.length?`<p class="muted">答錯過最多次的 ${w.length} 個，多練幾次就會記住。</p>${w.map(x=>`<div class="wk">${lvTag(x.lv)} <b lang="ko">${esc(x.p)}</b> <span class="muted">${esc(x.zh)}</span><span class="wkn">✗ ${rec(x.id).ng}</span></div>`).join('')}<div class="row" style="margin-top:8px"><button class="btn pri" id="wkSpeak">🎤 口說練這些</button><button class="btn" id="wkListen">🎧 聽這些</button></div>`:'<p class="muted">目前沒有常忘的片語 👍</p>'})()}</div>
    <div class="card"><h2>最近 7 天</h2><div style="display:flex;gap:6px;align-items:flex-end;height:90px">${days.map(d=>`<div style="flex:1;text-align:center"><div style="background:var(--pri);height:${d[1]/mx*64}px;border-radius:4px 4px 0 0"></div><small class="muted">${d[0]}<br>${d[1]}</small></div>`).join('')}</div></div>
    <div class="card"><h2>⚙️ 設定</h2>
@@ -558,7 +660,7 @@ function renderStats(){
    <div class="card" id="bkCard"><h2>💾 備份與還原</h2><p class="muted">學習紀錄只存在這支手機的瀏覽器，不會上傳。換手機前請先匯出備份。</p>
     <p id="bkLast">${store.lastBackup?`上次匯出：${store.lastBackup}（${daysSince(store.lastBackup)} 天前）`:'還沒匯出過備份。'}</p>
     <div class="row"><button class="btn" id="bExp">💾 匯出備份</button><label class="btn">📂 匯入備份<input type="file" id="bImp" accept=".json,application/json" hidden></label><button class="btn" id="bReset">🗑 清除紀錄</button></div></div>
-   <div class="card"><h2>ℹ️ 關於</h2><p class="muted">日常韓語片語 500 V${APP_VERSION}<br>給初學者的 ${P.length} 個韓語日常片語，分 ${LV.map(l=>l.zh).join('、')}五級、${window.CATS.length} 種情境；每個片語都有羅馬拼音（照唸法寫）、中文、例句和語氣標籤。另有字母入門、拼字練習和常見的音變。</p></div>`;
+   <div class="card"><h2>ℹ️ 關於</h2><p class="muted">日常韓語片語 500 V${APP_VERSION}<br>給初學者的 ${P.length} 個韓語日常片語，分 ${LV.map(l=>l.zh).join('、')}五級、${window.CATS.length} 種情境；每個片語都有羅馬拼音（照唸法寫）、中文、例句和語氣標籤。另有 ${DLG.length} 段日常對話（聽整段、角色練習）、字母入門、拼字練習和常見的音變。</p></div>`;
   const ws=$('#wkSpeak');if(ws)ws.onclick=()=>startStudy(weakList(10).map(x=>x.id),[],{speak:true});
   const wl=$('#wkListen');if(wl)wl.onclick=()=>startListen(weakList(10).map(x=>x.id),'常忘的片語');
   $('#sVoice').onclick=()=>speak('안녕하세요. 만나서 반가워요.');
@@ -581,7 +683,7 @@ function applySet(){
 }
 /* ---------- 11 啟動與更新 ---------- */
 let cur='today';
-function render(){({today:renderToday,list:renderList,hangul:renderHangul,quiz:renderQuiz,stats:renderStats})[cur]()}
+function render(){({today:renderToday,list:renderList,dlg:renderDlg,hangul:renderHangul,quiz:renderQuiz,stats:renderStats})[cur]()}
 function go(pg){cur=pg;$$('.page').forEach(p=>p.classList.toggle('on',p.id==='pg-'+pg));$$('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.pg===pg));render();scrollTo(0,0)}
 $$('.tabs button').forEach(b=>b.onclick=()=>go(b.dataset.pg));
 $('#appVer').textContent='V'+APP_VERSION;
