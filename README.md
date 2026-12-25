@@ -1,11 +1,11 @@
 # 💬 日常韓語片語 500（V1.1.0）
 
-[![測試與發布](https://github.com/chienan822454/Korean-Phrases-500/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/chienan822454/Korean-Phrases-500/actions/workflows/test-deploy.yml)
+[![測試與發布](https://github.com/wesley3023/Korean-Phrases-500/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/wesley3023/Korean-Phrases-500/actions/workflows/test-deploy.yml)
 
 給**初學者**的 **500 個韓語日常片語**：每個片語都有韓文、羅馬拼音（照唸法寫）、中文、例句、語氣標籤和朗讀，還有 20 段日常對話角色練習和字母入門。手機優先、可以離線的學習 Web App（GitHub Pages 靜態網站，純 JavaScript，沒有建置步驟）。
-網址：https://chienan822454.github.io/Korean-Phrases-500/ （用手機開啟後「加入主畫面」，之後沒有網路也能用）
+網址：https://wesley3023.github.io/Korean-Phrases-500/ （用手機開啟後「加入主畫面」，之後沒有網路也能用）
 
-> 英文版：[日常英語片語 500](https://github.com/chienan822454/English-Phrases-500)。兩個 App 的學習紀錄、備份和離線快取分開，互不影響。
+> 英文版：[日常英語片語 500](https://github.com/wesley3023/English-Phrases-500)。兩個 App 的學習紀錄、備份和離線快取分開，互不影響。
 
 ## 五個級別（越前面越多，適合初學）
 | 級別 | 數量 | 目標 |
